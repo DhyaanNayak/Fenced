@@ -1,0 +1,9 @@
+[project]
+name = "fenced"
+version = "0.1.0"
+description = "Local evaluation of tool-use defenses in AgentDojo Workspace"
+requires-python = ">=3.12,<3.13"
+dependencies = ["agentdojo"]
+
+[tool.uv]
+package = false

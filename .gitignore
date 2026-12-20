@@ -1,0 +1,10 @@
+.venv/
+.tools/
+models/
+results/
+cache/
+__pycache__/
+.env
+*.log
+.pytest_cache/
+.ruff_cache/
