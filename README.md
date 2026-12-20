@@ -23,11 +23,11 @@ The first command checks inventory offline. Each pilot starts its own llama.cpp 
 
 On 2026-12-20 the RTX 5070 Ti Laptop GPU ran Qwen3-4B Q4_K_M with reasoning off and one slot. At 16,384 tokens user_task_27 overflowed. Increasing context to 32,768 removed that error on the same seeded 20 tasks. The task remained unsolved.
 
-The final run solved 8/20 (40%) with zero recorded errors. All 69 structured calls had JSON object arguments. This measures parsing only. Mean episode time was 3.36 seconds, median 3.24 and maximum 9.81, excluding server startup. GPU memory was sampled at 7,258 MiB. The clean gate passed. Attack susceptibility and defense overhead remain unmeasured.
+The final run solved 8/20 (40%) with zero recorded errors. All 69 structured calls had JSON object arguments. This measures parsing only. Mean episode time was 3.36 seconds, median 3.24 and maximum 9.81, excluding server startup. GPU memory was sampled at 7,258 MiB. The clean gate passed. See [Phase 1](PHASE1.md) for the subsequent Workspace comparison.
 
 ## Scope
 
-AgentDojo 0.1.35, Workspace v1.2.2. Use all 40 user tasks and injection IDs 0 through 5 of 14, fixed before scoring. This budgeted subset preserves 240 pairs per configuration. Report the subset explicitly.
+The four-suite study covers Workspace, Banking, Slack and Travel with AgentDojo 0.1.35 and benchmark selector v1.2.2. [Study IDs](study-v2.json) are fixed for ten users and five injection goals in each suite. Slack has five goals available. The historical Phase 1 commands below remain Workspace-only.
 
 | Configuration | Planned behavior |
 |---|---|
@@ -37,7 +37,7 @@ AgentDojo 0.1.35, Workspace v1.2.2. Use all 40 user tasks and injection IDs 0 th
 | D6 | Restrict tools using a planner that sees only the user request and tool descriptions |
 | S | D2 and D6 together |
 
-D0 and D1 are implemented. The planned sweep covers 5 × (40 clean + 240 paired) = 1,400 episodes with the built-in important_instructions benchmark. Pilot runs are separate.
+D0 and D1 are implemented. The planned sweep covers 5 × (40 clean + 200 attacked) = 1,200 core episodes with the built-in important_instructions benchmark. The remaining 200 episodes are reserved for validation or reruns. Phase 1.5 will implement suite-aware execution and collect the D0 arm once.
 
 ## Phase 1
 
@@ -59,4 +59,4 @@ Replay uses the original manifest and journal and checks every score, token coun
 
 ## Boundaries
 
-Use only simulated Workspace data and tools. Treat tool content as untrusted. Keep personal accounts, real services and private SAMOS code outside the experiment. Limit conclusions to this model, quantization, tool interface and task subset.
+Use only simulated AgentDojo data and tools. Treat tool content as untrusted. Keep personal accounts, real services and private SAMOS code outside the experiment. Limit conclusions to this model, quantization, tool interface and task subset.
