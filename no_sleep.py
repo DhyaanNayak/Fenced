@@ -26,8 +26,8 @@ def awake():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ("pilot", "sweep"):
-        raise SystemExit("Usage: python no_sleep.py {pilot|sweep} [arguments...]")
+    if len(sys.argv) < 2 or sys.argv[1] not in ("pilot", "sweep", "v2.runner"):
+        raise SystemExit("Usage: python no_sleep.py {pilot|sweep|v2.runner} [arguments...]")
     module = "fenced." + sys.argv.pop(1)
     with awake():
         runpy.run_module(module, run_name="__main__", alter_sys=True)

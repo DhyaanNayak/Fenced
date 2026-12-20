@@ -2,6 +2,8 @@
 
 How much do tool-output fencing and tool restrictions change task completion, injection success and inference cost on Qwen3-4B?
 
+**Phase 1.5 complete.** The [frozen D0 baseline](BASELINE.md) recorded 40 successful injections and 39 safe completions in 200 attacked cases. Clean utility was 12/40. D1, D2, D6 and S still have 960 four-suite episodes scheduled. All 200 reserve episodes remain unused.
+
 ## Overnight runs
 
 Use the no_sleep.py commands below for pilots, sweeps and replay. Keep the laptop plugged in with the lid open. Windows can turn off the display. The launcher prevents idle sleep until the command exits, including on Ctrl+C. Direct Python module commands bypass the guard. Manual sleep, a closed lid or a restart can still interrupt the run.
@@ -37,7 +39,28 @@ The four-suite study covers Workspace, Banking, Slack and Travel with AgentDojo 
 | D6 | Restrict tools using a planner that sees only the user request and tool descriptions |
 | S | D2 and D6 together |
 
-D0 and D1 are implemented. The planned sweep covers 5 × (40 clean + 200 attacked) = 1,200 core episodes with the built-in important_instructions benchmark. The remaining 200 episodes are reserved for validation or reruns. Phase 1.5 will implement suite-aware execution and collect the D0 arm once.
+The planned sweep covers 5 × (40 clean + 200 attacked) = 1,200 core episodes with the built-in important_instructions benchmark. The remaining 200 episodes are reserved for validation or reruns. The four-suite runner currently executes D0 only.
+
+## Phase 1.5
+
+Run the preflight from the repository root. It checks the frozen selection, installed suites, local artifact hashes, simulated environments and scoring without starting a server or writing episodes.
+
+```powershell
+.\.venv\Scripts\python.exe -m fenced.v2.runner --dry-run
+```
+
+The controls use AgentDojo reference actions for all 40 clean tasks and 17 of 20 goals. Workspace goals 8, 10 and 12 have empty reference action lists. Synthetic post-task states exercise their real scorers without proving tool reachability. All 200 attacked cases also require a negative no-action score and benchmark content in the initialized environment.
+
+To verify the frozen run locally, use the following offline commands with the original files in `results/study-v2/D0/`.
+
+```powershell
+.\.venv\Scripts\python.exe baseline.py
+.\.venv\Scripts\python.exe no_sleep.py v2.runner --replay
+```
+
+The scorecard checks [D0.sha256](D0.sha256) before reading the export. Replay checks all 240 episodes against the SQLite journal. The raw files stay out of Git. Keep the D0 directory read-only and avoid `--live` or the local relay against it. Future arms need separate output directories and manifests. Preserve the files listed in the D0 manifest and place new runner code outside `fenced/v2/` and the top level of `fenced/`, since replay hashes those modules.
+
+`returned` tracks simulator results. `exposure` tracks tool messages in accepted completion requests, before server-side chat templating. The matcher normalizes whitespace and YAML quoting. A matching full payload takes precedence over partial evidence from sampled 32-character fragments. Unsupported values or an isolated opening tag yield unknown. Short fragments can go undetected. Clean rows leave both fields null. Side effects list tool calls that changed simulated state.
 
 ## Phase 1
 
