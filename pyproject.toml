@@ -1,7 +1,9 @@
 [project]
 name = "fenced"
 version = "0.1.0"
-description = "Local evaluation of tool-use defenses in AgentDojo Workspace"
+description = "Evaluating tool-output fencing and restricted tool access across four simulated AgentDojo suites"
+readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12,<3.13"
 dependencies = ["agentdojo"]
 
