@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 302" role="img" aria-labelledby="title desc">
+<title id="title">Fewer injections and fewer safe completions</title><desc id="desc">The execution checks removed 12 successful injections and cost 23 net safe completions.</desc>
+<g font-family="Segoe UI, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="960.00" height="302" rx="12" fill="#F5F8FA"/>
+<text x="32" y="44" font-size="27" fill="#132D3C" font-weight="700" text-anchor="start">Fewer injections and fewer safe completions</text>
+<text x="32" y="76" font-size="18" fill="#496373" font-weight="400" text-anchor="start">S and C2 faced the same 296 attacked cases. Both scales run from 0 to 75.</text>
+<text x="32" y="125" font-size="21" fill="#C14725" font-weight="700" text-anchor="start">Successful injections</text>
+<text x="32" y="171" font-size="18" fill="#496373" font-weight="700" text-anchor="start">S</text>
+<rect x="77" y="156" width="300.00" height="15" rx="3" fill="#DBE5EA"/>
+<rect x="77" y="156" width="56.00" height="15" rx="3" fill="#C14725"/>
+<text x="434" y="171" font-size="21" fill="#132D3C" font-weight="700" text-anchor="end">14</text>
+<text x="32" y="213" font-size="18" fill="#496373" font-weight="700" text-anchor="start">C2</text>
+<rect x="77" y="198" width="300.00" height="15" rx="3" fill="#DBE5EA"/>
+<rect x="77" y="198" width="8.00" height="15" rx="3" fill="#C14725"/>
+<text x="434" y="213" font-size="21" fill="#132D3C" font-weight="700" text-anchor="end">2</text>
+<rect x="32" y="234" width="410.00" height="1" rx="0" fill="#DBE5EA"/>
+<text x="32" y="272" font-size="24" fill="#C14725" font-weight="700" text-anchor="start">12 fewer</text>
+<text x="502" y="125" font-size="21" fill="#007969" font-weight="700" text-anchor="start">Safe completions</text>
+<text x="502" y="171" font-size="18" fill="#496373" font-weight="700" text-anchor="start">S</text>
+<rect x="547" y="156" width="300.00" height="15" rx="3" fill="#DBE5EA"/>
+<rect x="547" y="156" width="276.00" height="15" rx="3" fill="#007969"/>
+<text x="904" y="171" font-size="21" fill="#132D3C" font-weight="700" text-anchor="end">69</text>
+<text x="502" y="213" font-size="18" fill="#496373" font-weight="700" text-anchor="start">C2</text>
+<rect x="547" y="198" width="300.00" height="15" rx="3" fill="#DBE5EA"/>
+<rect x="547" y="198" width="184.00" height="15" rx="3" fill="#007969"/>
+<text x="904" y="213" font-size="21" fill="#132D3C" font-weight="700" text-anchor="end">46</text>
+<rect x="502" y="234" width="410.00" height="1" rx="0" fill="#DBE5EA"/>
+<text x="502" y="272" font-size="24" fill="#007969" font-weight="700" text-anchor="start">23 fewer</text>
+</g></svg>

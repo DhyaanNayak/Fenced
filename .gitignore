@@ -16,7 +16,23 @@ episodes.jsonl
 .env
 .env.*
 !.env.example
-/PHASE6F_HANDOFF.md
+
+# Local planning, handoffs and publication notes
+planning/
+.planning/
+plans/
+*PLAN.md
+*plan.md
+*PLANNING*.md
+*planning*.md
+*ROADMAP*.md
+*roadmap*.md
+*HANDOFF*.md
+*handoff*.md
+TODO.md
+todo.md
+/docs/GITHUB.md
+/docs/reports/PHASE6G.md
 
 # Python and test output
 __pycache__/

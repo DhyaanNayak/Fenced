@@ -18,7 +18,12 @@ def read(name):
 
 
 def check_file(name, expected):
-    if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != expected:
+    path = ROOT / name
+    if "/" not in name and name.endswith(".py"):
+        path = ROOT / "scripts/archive" / name
+    if "/" not in name and name.endswith(".md"):
+        path = ROOT / "docs/protocols" / name
+    if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
         raise ValueError(f"Frozen file changed: {name}")
 
 
@@ -29,7 +34,7 @@ def digest(obj):
 
 
 def check_freezes():
-    design = read("phase7-design.json")
+    design = json.loads((ROOT / "docs/protocols/data/phase7-design.json").read_bytes())
     check_file("PHASE6_PROTOCOL.md", design["protocol_sha256"])
     check_file("data/phase6i-freeze.json", design["c8_freeze_sha256"])
     c8 = read("phase6i-freeze.json")
@@ -66,17 +71,20 @@ def check_outputs():
         work = Path(tmp)
         (work / "data").mkdir()
         (work / "docs/figures").mkdir(parents=True)
-        for source in ("study-v2.json", "data/study-v2.jsonl", "data/phase5.json",
+        (work / "docs/reports").mkdir()
+        for source in ("data/study-v2.json", "data/study-v2.jsonl", "data/phase5.json",
                        "data/phase6b.json", "data/phase6d.json", "data/phase6e.json",
-                       "data/phase7-exploratory-final.json"):
+                       "data/phase6i-challenge-results.json", "data/phase7-exploratory-final.json"):
             shutil.copyfile(ROOT / source, work / source)
         for script, outputs in (
-            ("analyze_study.py", ("REPORT.md", "docs/figures/cost.svg", "docs/figures/outcomes.svg")),
-            ("phase5_report.py", ("PHASE5_TABLES.md", "docs/figures/phase5.svg")),
+            ("scripts/overview.py", ("docs/figures/defenses.svg", "docs/figures/holdout.svg",
+                                     "docs/figures/wording.svg", "docs/figures/tokens.svg")),
+            ("scripts/analyze_study.py", ("docs/reports/REPORT.md", "docs/figures/cost.svg", "docs/figures/outcomes.svg")),
+            ("scripts/phase5_report.py", ("docs/reports/PHASE5_TABLES.md", "docs/figures/phase5.svg")),
             ("scripts/phase6b_charts.py", ("docs/figures/phase6b.svg", "docs/figures/phase6b-pairs.svg")),
             ("scripts/phase6d_chart.py", ("docs/figures/phase6d.svg",)),
             ("scripts/phase6e_charts.py", ("docs/figures/phase6e.svg",)),
-            ("phase7_chart.py", ("docs/figures/phase7.svg",)),
+            ("scripts/phase7_chart.py", ("docs/figures/phase7.svg",)),
         ):
             subprocess.run([sys.executable, "-I", "-S", "-X", "utf8", ROOT / script],
                            cwd=work, check=True)

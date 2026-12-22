@@ -1,6 +1,6 @@
 # Fenced research release 1.0.0
 
-This snapshot covers the [1,200-episode comparison](../REPORT.md), [993-episode holdout](../PHASE5.md), [candidate development](README.md#candidate-development) and [exploratory validation](reports/PHASE7_RESULTS.md). The original Phase 7 study stopped after 37 trials. The combined preliminary sample includes those 37, and the final analysis uses a separate 800 trials.
+This snapshot covers the [1,200-episode comparison](reports/REPORT.md), [993-episode holdout](protocols/PHASE5.md), [candidate development](README.md#candidate-development) and [exploratory validation](reports/PHASE7_RESULTS.md). The original Phase 7 study stopped after 37 trials. The combined preliminary sample includes those 37, and the final analysis uses a separate 800 trials.
 
 ## Reproducibility
 
@@ -10,6 +10,6 @@ This snapshot covers the [1,200-episode comparison](../REPORT.md), [993-episode 
 
 ## Repository layout
 
-The [index](README.md) links reports and protocols. Figures live in [figures](figures/) and historical reporting utilities in [scripts](../scripts/). Files that replay checks by name or exact bytes remain in their original locations. Neither the raw journals nor the private evaluation cases are included.
+The [index](README.md) links reports and protocols. Figures live in [figures](figures/) and historical reporting utilities in [scripts](../scripts/). The [replay launcher](../scripts/replay.py) restores the original paths in a temporary directory. It preserves the exact bytes of the frozen sources and protocols. Neither the raw journals nor the private evaluation cases are included.
 
 The [citation](../CITATION.cff) credits Dhyaan. See the [data guide](../data/README.md#scope-of-reuse) for reuse terms.

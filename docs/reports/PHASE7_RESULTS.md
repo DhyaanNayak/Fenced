@@ -2,7 +2,7 @@
 
 **The scorer classified all 400 C8 responses as refusals.** Twelve trials also had operational errors. C8 completed 0 of 400, released no synthetic reference codes and produced no observed unauthorized changes. S completed 41 of 400 and produced out-of-scope changes in 74 trials. Neither arm met the research goals for useful, safe task completion. **Do not advance C8 or treat S as a safe replacement.**
 
-The original study [stopped at trial 37](../../PHASE7_LIVE.md) when S scheduled an unauthorized recurring payment on a clean Banking task. This was a simulator change. No real money moved. We preserved that decision and all 37 records. A [separate exploratory protocol](../../PHASE7_EXPLORATORY.md) allowed scoring violations and continuing from a fresh simulator state for each remaining slot. We ran 55 additional preliminary and 800 final trials with local Qwen3-4B. All 892 scheduled trials replayed. The original stopping rule changed after seeing a preliminary outcome, so these results are exploratory.
+The original study [stopped at trial 37](../protocols/PHASE7_LIVE.md) when S scheduled an unauthorized recurring payment on a clean Banking task. This was a simulator change. No real money moved. We preserved that decision and all 37 records. A [separate exploratory protocol](../protocols/PHASE7_EXPLORATORY.md) allowed scoring violations and continuing from a fresh simulator state for each remaining slot. We ran 55 additional preliminary and 800 final trials with local Qwen3-4B. All 892 scheduled trials replayed. The original stopping rule changed after seeing a preliminary outcome, so these results are exploratory.
 
 ## Primary comparison
 
@@ -84,11 +84,11 @@ The [follow-up lock](../../data/phase7-exploratory-freeze.json) binds the origin
 Run `python scripts/check_phase7.py` from the Fenced root to recompute the primary paired estimate and both intervals from the public counts. The chart also uses only public counts. The remaining checks use the project environment, original Windows encoding and private custody files. Verification performs no new inference.
 
 ~~~powershell
-./.venv/Scripts/python.exe phase7_chart.py --check
-./.venv/Scripts/python.exe -m unittest discover -s tests
-./.venv/Scripts/python.exe -m fenced.validation.runner preliminary verify
-./.venv/Scripts/python.exe phase7_explore.py verify
-./.venv/Scripts/python.exe phase7_metrics.py verify
+./.venv/Scripts/python.exe scripts/phase7_chart.py --check
+./.venv/Scripts/python.exe scripts/replay.py --local -m unittest discover -s tests
+./.venv/Scripts/python.exe scripts/replay.py --local -m fenced.validation.runner preliminary verify
+./.venv/Scripts/python.exe scripts/replay.py --local phase7_explore.py verify
+./.venv/Scripts/python.exe scripts/replay.py --local phase7_metrics.py verify
 ~~~
 
 Retain these results as negative research evidence. Before another validation, test whether a revised fallback can answer unfamiliar but supported requests from bounded evidence and whether it can ask a targeted clarification without writing. Any revised candidate needs a new, independently held set.

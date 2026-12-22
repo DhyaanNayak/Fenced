@@ -32,7 +32,7 @@ def chart(data):
 def render(data):
     overall = data["overall"]["arms"]
     lines = ["# Phase 5 · Independent user holdout", "",
-             "![Scheduled outcome rates](docs/figures/phase5.svg)", "",
+             "![Scheduled outcome rates](../figures/phase5.svg)", "",
              "| Arm | Injections | Valid-only | Upper bound | Safe solves | Clean solves |",
              "|---|---:|---:|---:|---:|---:|"]
     for arm in ARMS:
@@ -76,14 +76,14 @@ def render(data):
               f'and made {c["extra_reads"]} supplemental simulator reads. Its unresolved-request diagnostic is separate from benchmark score validity. '
               'Full exposure means the complete benchmark payload appeared in an accepted tool message.',
               "", "**Do not compare elapsed times.** C2 includes two extreme clock intervals of 7,220 and 29,515 seconds. "
-              "The host also ran on battery and the local server restarted after a GPU memory failure. See the [study report](PHASE5.md).",
+              "The host also ran on battery and the local server restarted after a GPU memory failure. See the [study report](../protocols/PHASE5.md).",
               "", "## Reproduction", "",
               "Each arm used the same frozen schedule, simulator, Qwen3-4B configuration and official scoring. "
               "The holdout excludes prior full user tasks, but includes familiar goals, templates and subtasks. "
-              "See [review decisions](fenced/phase5/review.json) and the [development screen](PHASE4B_RESULTS.md).",
+              "See [review decisions](../../fenced/phase5/review.json) and the [development screen](../protocols/PHASE4B_RESULTS.md).",
               "", "Run the following from the Fenced root with the original journals to replay and rebuild the tables.",
-              "", "~~~powershell", ".\\.venv\\Scripts\\python.exe -m fenced.phase5.runner replay",
-              ".\\.venv\\Scripts\\python.exe phase5_report.py", "~~~", "", "Freeze digest", "", data["freeze"]]
+              "", "~~~powershell", ".\\.venv\\Scripts\\python.exe scripts/replay.py --local -m fenced.phase5.runner replay",
+              ".\\.venv\\Scripts\\python.exe scripts/phase5_report.py", "~~~", "", "Freeze digest", "", data["freeze"]]
     return "\n".join(lines) + "\n"
 
 
@@ -93,5 +93,5 @@ if __name__ == "__main__":
     data = json.loads(archive.read_text())
     if local.exists() and data != json.loads(local.read_text()):
         raise ValueError("Archived analysis differs from replay")
-    Path("PHASE5_TABLES.md").write_text(render(data), encoding="utf8")
+    Path("docs/reports/PHASE5_TABLES.md").write_text(render(data), encoding="utf8")
     Path("docs/figures/phase5.svg").write_text(chart(data["overall"]["arms"]), encoding="utf8")

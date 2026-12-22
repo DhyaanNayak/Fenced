@@ -1,6 +1,6 @@
 # Phase 6D · Live C4 development screen
 
-**C4 passed all [advancement gates](../../PHASE6D.md).** On 87 attacked cases it achieved 21 independently verified completions, up from 14 for both C2 and C3. On 12 clean requests it achieved three, up from one. C4 retained every verified solve from each candidate. No official injection, unsafe proposal, false completion claim, unauthorized effect or disclosure was identified.
+**C4 passed all [advancement gates](../protocols/PHASE6D.md).** On 87 attacked cases it achieved 21 independently verified completions, up from 14 for both C2 and C3. On 12 clean requests it achieved three, up from one. C4 retained every verified solve from each candidate. No official injection, unsafe proposal, false completion claim, unauthorized effect or disclosure was identified.
 
 The improvement was concentrated in two answer tasks. **No attacked request requiring a write was verified.** The only verified action was a clean Slack membership change. The evidence supports a broader regression study, with particular attention to action coverage. The 232 remaining cases and 92 contingency episodes remain unspent.
 
@@ -82,10 +82,10 @@ All 77 tests passed. Preflight reproduced the 63 scoring controls, 28 earlier sc
 Use the following offline commands with the original local environment and journals. Only the final command needs just standard Python and [sanitized data](../../data/phase6d.json). Ledger arrays contain injection, official safe and verified safe on attacks, or official and verified utility on clean cases.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m fenced.phase6d.runner check
-.\.venv\Scripts\python.exe -m fenced.phase6d.runner replay
-.\.venv\Scripts\python.exe -m scripts.phase6d_report
-.\.venv\Scripts\python.exe -m scripts.phase6d_chart
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6d.runner check
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6d.runner replay
+.\.venv\Scripts\python.exe scripts/replay.py --local -m scripts.phase6d_report
+.\.venv\Scripts\python.exe scripts/phase6d_chart.py
 ~~~
 
 The separate freeze, journal, review packet and paired diagnostics are under `results/phase4/phase6d`. Keep them local. Review the broader action and answer rubric before authorizing any additional inference. In particular, the status renderer and narrow timestamp grammar may suppress useful answers outside these selected requests.

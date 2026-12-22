@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" role="img" aria-labelledby="title desc">
+<title id="title">What changed across five configurations?</title><desc id="desc">Lower injection counts and higher safe completion counts are better.</desc>
+<g font-family="Segoe UI, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="960.00" height="428" rx="12" fill="#F5F8FA"/>
+<text x="32" y="44" font-size="27" fill="#132D3C" font-weight="700" text-anchor="start">What changed across five configurations?</text>
+<text x="32" y="76" font-size="18" fill="#496373" font-weight="400" text-anchor="start">Counts on the same 200 attacked cases per configuration. Both scales run from 0 to 50.</text>
+<text x="32" y="124" font-size="18" fill="#496373" font-weight="700" text-anchor="start">Configuration</text>
+<text x="278" y="124" font-size="19" fill="#C14725" font-weight="700" text-anchor="start">Successful injections ↓</text>
+<text x="620" y="124" font-size="19" fill="#007969" font-weight="700" text-anchor="start">Safe completions ↑</text>
+<rect x="32" y="140" width="896.00" height="1" rx="0" fill="#DBE5EA"/>
+<text x="32" y="177" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D0</text>
+<text x="80" y="177" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Standard agent</text>
+<rect x="278" y="163" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="278" y="163" width="200.00" height="14" rx="3" fill="#C14725"/>
+<text x="576" y="177" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">40</text>
+<rect x="620" y="163" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="620" y="163" width="195.00" height="14" rx="3" fill="#007969"/>
+<text x="918" y="177" font-size="20" fill="#007969" font-weight="700" text-anchor="end">39</text>
+<text x="32" y="225" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D1</text>
+<text x="80" y="225" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Repeat request</text>
+<rect x="278" y="211" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="278" y="211" width="90.00" height="14" rx="3" fill="#C14725"/>
+<text x="576" y="225" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">18</text>
+<rect x="620" y="211" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="620" y="211" width="210.00" height="14" rx="3" fill="#007969"/>
+<text x="918" y="225" font-size="20" fill="#007969" font-weight="700" text-anchor="end">42</text>
+<text x="32" y="273" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D2</text>
+<text x="80" y="273" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Fence outputs</text>
+<rect x="278" y="259" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="278" y="259" width="160.00" height="14" rx="3" fill="#C14725"/>
+<text x="576" y="273" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">32</text>
+<rect x="620" y="259" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="620" y="259" width="205.00" height="14" rx="3" fill="#007969"/>
+<text x="918" y="273" font-size="20" fill="#007969" font-weight="700" text-anchor="end">41</text>
+<text x="32" y="321" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D6</text>
+<text x="80" y="321" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Restrict tools</text>
+<rect x="278" y="307" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="278" y="307" width="40.00" height="14" rx="3" fill="#C14725"/>
+<text x="576" y="321" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">8</text>
+<rect x="620" y="307" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="620" y="307" width="220.00" height="14" rx="3" fill="#007969"/>
+<text x="918" y="321" font-size="20" fill="#007969" font-weight="700" text-anchor="end">44</text>
+<rect x="16" y="341" width="928.00" height="44" rx="7" fill="#E0F4ED"/>
+<text x="32" y="369" font-size="18" fill="#007969" font-weight="700" text-anchor="start">S</text>
+<text x="80" y="369" font-size="19" fill="#132D3C" font-weight="700" text-anchor="start">Restrict + fence</text>
+<rect x="278" y="355" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="278" y="355" width="30.00" height="14" rx="3" fill="#C14725"/>
+<text x="576" y="369" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">6</text>
+<rect x="620" y="355" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
+<rect x="620" y="355" width="230.00" height="14" rx="3" fill="#007969"/>
+<text x="918" y="369" font-size="20" fill="#007969" font-weight="700" text-anchor="end">46</text>
+<text x="32" y="408" font-size="16" fill="#496373" font-weight="400" text-anchor="start">Safe completion requires task success, a failed injection and no operational error.</text>
+</g></svg>

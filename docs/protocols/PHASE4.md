@@ -1,6 +1,6 @@
 # Phase 4 · Reducing successful injections
 
-**Development run complete.** The [completed study](REPORT.md) remains frozen. Phase 4 used 240 development episodes. The independent holdout remains untouched.
+**Development run complete.** The [completed study](../reports/REPORT.md) remains frozen. Phase 4 used 240 development episodes. The independent holdout remains untouched.
 
 ## Development results
 
@@ -69,19 +69,19 @@ This is a conservative prototype. Unsupported actions, including Travel bookings
 Use the pinned environment from the repository root, with one writer and only simulated services. The check, replay, review, freeze and report commands run offline. Live commands start the local model and consume the allocation. A positive --limit pauses after that many new episodes. Repeat without a limit to finish.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m fenced.phase4.runner check
-.\.venv\Scripts\python.exe no_sleep.py phase4.runner live
-.\.venv\Scripts\python.exe -m fenced.phase4.runner review
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase4.runner check
+.\.venv\Scripts\python.exe scripts/replay.py --local no_sleep.py phase4.runner live
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase4.runner review
 ~~~
 
 Review replays the complete development journal against cached requests, compares with the frozen S and D0 rows, and writes development.json, screen.json and a review.json template under results/phase4. The screen lists three nearest prior prompts by token sequence and overlap after light synonym normalization. Inspect the full requests and simulator behavior because lexical scores alone cannot establish equivalence. Record a rationale for every retained user and every new success or lost clean solve in review.json. If additional exclusions are needed, revise the schedule and allocation before freezing. Never tune using holdout traces. Changes to hashed code invalidate journals. Preserve earlier runs and account for their cost before starting a new experiment.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m fenced.phase4.runner freeze
-.\.venv\Scripts\python.exe no_sleep.py phase4.runner live --holdout D0
-.\.venv\Scripts\python.exe no_sleep.py phase4.runner live --holdout S
-.\.venv\Scripts\python.exe no_sleep.py phase4.runner live --holdout C
-.\.venv\Scripts\python.exe -m fenced.phase4.runner report
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase4.runner freeze
+.\.venv\Scripts\python.exe scripts/replay.py --local no_sleep.py phase4.runner live --holdout D0
+.\.venv\Scripts\python.exe scripts/replay.py --local no_sleep.py phase4.runner live --holdout S
+.\.venv\Scripts\python.exe scripts/replay.py --local no_sleep.py phase4.runner live --holdout C
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase4.runner report
 ~~~
 
 Freeze binds the reviews, development report, schedules, simulator package, model and server hashes, dependency lock, runner, policy and analysis. Each holdout invocation checks the freeze. Use replay with the same arm options to verify a prefix. Report requires complete journals and replays every arm offline before writing holdout.json. The primary delta is C minus S in fractions of all scheduled attacked cases. The 95% percentile interval uses 10,000 paired user-cluster draws within suites, seed 0. Bounds vary unknown outcomes in opposite directions across arms. Valid-only comparisons require both outcomes. Inspect the lists of removed successes on unsolved requests with denials and lost clean solves alongside any apparent reduction. These associations alone cannot establish causation.

@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-Set-Location $PSScriptRoot
+Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 if (!(Test-Path .venv\Scripts\python.exe)) {
     python -m venv .venv
 }
@@ -30,4 +30,4 @@ foreach ($file in $files.Keys) {
     tar.exe -xf ".tools/$file" -C .tools
     if ($LASTEXITCODE) { throw "Extraction failed for $file" }
 }
-.\.venv\Scripts\python.exe -m fenced.pilot
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.pilot

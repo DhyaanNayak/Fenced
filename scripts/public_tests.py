@@ -21,4 +21,7 @@ def load_tests(loader, tests, pattern):
 
 
 if __name__ == "__main__":
+    if not Path("study-v2.json").is_file():
+        from scripts.replay import main
+        sys.exit(main(["-m", "scripts.public_tests", *sys.argv[1:]]))
     unittest.main()

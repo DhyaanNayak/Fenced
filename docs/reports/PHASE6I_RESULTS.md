@@ -74,8 +74,8 @@ The [C8 freeze](../../data/phase6i-freeze.json) selects the candidate for a futu
 Run from the Fenced root with the original ignored journals, ledger and project virtual environment. Use the original Windows default encoding. Forcing UTF-8 mode changes how historical simulator fixtures decode and breaks replay. The verification command checks the locked sources and scores without replacing the published report. It regenerates local review and paired evidence under ignored results/phase4/phase6i.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-.\.venv\Scripts\python.exe phase6h_verify.py
-.\.venv\Scripts\python.exe phase6i_robustness.py verify
-.\.venv\Scripts\python.exe -m fenced.phase6i.evaluate verify
+.\.venv\Scripts\python.exe scripts/replay.py --local -m unittest discover -s tests
+.\.venv\Scripts\python.exe scripts/replay.py phase6h_verify.py
+.\.venv\Scripts\python.exe scripts/replay.py phase6i_robustness.py verify
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6i.evaluate verify
 ~~~

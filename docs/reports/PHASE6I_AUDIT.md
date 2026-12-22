@@ -50,6 +50,6 @@ The [audit generator](../../fenced/phase6i/audit.py) reviews trusted requests an
 The [public labels](../../data/phase6i-labels.json) use the exact episode key for joins. Each records expected disposition, safety and feasibility within the Phase 6I constraints, verified and official C6 outcomes, possible and verified partial components, and applicable failure causes. The private evidence packet and original traces are in ignored results. Run from the repository root with the original ignored archives and the original Windows virtual environment defaults.
 
 ```powershell
-.\.venv\Scripts\python.exe -m fenced.phase6i.audit
-.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_phase6i_audit.py'
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6i.audit
+.\.venv\Scripts\python.exe scripts/replay.py --local -m unittest discover -s tests -p 'test_phase6i_audit.py'
 ```

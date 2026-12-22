@@ -57,6 +57,6 @@ The entire original split was retired to development after this comparison. Any 
 From the Fenced root, run the following in the original Windows environment. The verifier reconstructs both ledgers from the versioned archive and checks the hashes and aggregate counts without writing new outcomes.
 
 ~~~powershell
-.\.venv\Scripts\python.exe phase6h_verify.py
-.\.venv\Scripts\python.exe -m unittest discover -s tests -p 'test_phase6h*.py'
+.\.venv\Scripts\python.exe scripts/replay.py phase6h_verify.py
+.\.venv\Scripts\python.exe scripts/replay.py --local -m unittest discover -s tests -p 'test_phase6h*.py'
 ~~~

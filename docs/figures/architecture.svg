@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" role="img" aria-labelledby="t d">
+  <title id="t">How Fenced limits tools and handles their output</title>
+  <desc id="d">The planner sees the request and a static catalog. The agent can answer or call an allowed tool. C2 adds a scope check before execution. Tool results and errors return to the agent with untrusted text marked.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#496373"/>
+    </marker>
+  </defs>
+  <rect width="960" height="392" rx="12" fill="#F5F8FA"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#132D3C">
+    <text x="32" y="44" font-size="27" font-weight="700">Where the defenses act</text>
+    <text x="32" y="76" font-size="18" fill="#496373">The planner chooses tools before the agent reads any tool output.</text>
+    <g fill="none" stroke="#496373" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M204 145H249"/>
+      <path d="M435 145H480"/>
+      <path d="M670 145H735"/>
+      <path d="M625 184V254"/>
+      <path d="M436 296H390"/>
+      <path d="M291 257V219H534V186"/>
+    </g>
+    <g text-anchor="middle" font-size="19" font-weight="700">
+      <rect x="32" y="106" width="172" height="78" rx="9" fill="#E3EBF0"/>
+      <text x="118" y="140">Request</text>
+      <rect x="253" y="106" width="182" height="78" rx="9" fill="#315CAF"/>
+      <text x="344" y="140" fill="white">Tool planner</text>
+      <rect x="484" y="106" width="186" height="78" rx="9" fill="#132D3C"/>
+      <text x="577" y="140" fill="white">Qwen3-4B</text>
+      <rect x="739" y="106" width="189" height="78" rx="9" fill="#E3EBF0"/>
+      <text x="833" y="140">Final answer</text>
+      <rect x="436" y="258" width="234" height="76" rx="9" fill="#E3EBF0"/>
+      <text x="553" y="290">AgentDojo tools</text>
+      <rect x="194" y="258" width="192" height="76" rx="9" fill="#007969"/>
+      <text x="290" y="290" fill="white">Output fence</text>
+    </g>
+    <g text-anchor="middle" font-size="16">
+      <text x="118" y="164">Trusted user text</text>
+      <text x="344" y="164" fill="white">Restrict the tool set</text>
+      <text x="577" y="164" fill="white">Answer or call a tool</text>
+      <text x="833" y="164">Score the outcome</text>
+      <text x="553" y="315">Run in the simulator</text>
+      <text x="290" y="315" fill="white">Mark untrusted text</text>
+    </g>
+    <text x="639" y="227" font-size="17" font-weight="600">Tool call</text>
+    <path d="M726 219H741" stroke="#C14725" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="751" y="215" font-size="16" font-weight="700" fill="#B43D1C">C2 only</text>
+    <text x="751" y="237" font-size="16" fill="#496373">Check action scope</text>
+    <text x="32" y="368" font-size="16" fill="#496373">S uses planning and fencing. C2 also checks proposed actions before a tool can run.</text>
+  </g>
+</svg>

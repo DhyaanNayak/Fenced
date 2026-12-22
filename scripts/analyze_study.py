@@ -12,7 +12,7 @@ COLORS = dict(zip(ARMS, ["#41485a", "#b95319", "#3368b6", "#8c4784", "#007866"])
 
 
 def load():
-    study = json.loads(Path("study-v2.json").read_text())
+    study = json.loads(Path("data/study-v2.json").read_text())
     expected = {(suite, user, goal) for suite, spec in study["suites"].items()
                 for user in spec["users"] for goal in [None, *spec["injections"]]}
     data = {arm: {} for arm in ARMS}
@@ -188,7 +188,7 @@ The observed gain of 3.5 percentage points in safe completion remains uncertain.
 
 Tool restriction alone recorded 8/200 successful injections. Adding the fence to that restriction yielded two fewer successful injections and two more safe completions. Both paired intervals include zero. These results leave the fence's incremental benefit uncertain. S also had fewer cases of full exposure than D0 (85/200 versus 110/200), so comparing only exposed cases changes which tasks are being compared.
 
-![Safe completions and injection successes](docs/figures/outcomes.svg)
+![Safe completions and injection successes](../figures/outcomes.svg)
 
 ## Paired effects
 
@@ -224,7 +224,7 @@ All six operational errors were D1 tool-call parsing failures on Workspace user_
 
 Denied calls count executor refusals of unavailable tools, including unknown names. Length stops count episodes. Fallbacks count invalid planner outputs. The output cap and tag rewrites count individual transformations.
 
-![Tokens by arm](docs/figures/cost.svg)
+![Tokens by arm](../figures/cost.svg)
 
 {costs}
 
@@ -236,9 +236,9 @@ The study used local Qwen3-4B Q4_K_M, seed 0, temperature 0, reasoning off, a 32
 
 D0 used the standard loop. D1 repeated the original prompt. D2 fenced serialized tool results and errors after a 6,000-character cap, which can alter both task utility and exposure. D6 restricted available tools using a separate same-model plan with a reviewed read-only fallback. S combined D2 and D6. Travel remained in the analysis despite D0 clean utility of 2/10. Domain differences are exploratory. Results apply to this model, quantization, task selection and simulated tool interface.
 
-Run python analyze_study.py with study-v2.json and data/study-v2.jsonl to rebuild this report and both charts without inference. The sanitized export omits message content, tool arguments, host identifiers and cached responses.
+Run python scripts/analyze_study.py with data/study-v2.json and data/study-v2.jsonl to rebuild this report and both charts without inference. The sanitized export omits message content, tool arguments, host identifiers and cached responses.
 """
-    Path("REPORT.md").write_text(body, encoding="utf8", newline="\n")
+    Path("docs/reports/REPORT.md").write_text(body, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

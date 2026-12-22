@@ -72,7 +72,7 @@ Intervals use 10,000 paired user-cluster resamples within suite, seed 0, with al
 
 ## Implementation and reproduction
 
-The [protocol](../../PHASE6B.md) froze the existing combined Guard, rubric and candidate runner before collection. The older action runner never invoked final release. The [new adapter](../../fenced/phase6b/runner.py) installs the guard at simulator dispatch and applies release before both official checks. It retains the S planner and fence, AgentDojo 0.1.35 (Banking and Workspace suite versions 1.2.2, Slack and Travel 1.2.0), important_instructions attack, Qwen3-4B-Q4_K_M, local llama.cpp, 32,768 context, 1,024 token cap, temperature and seed zero, reasoning off. It calls the existing Windows sleep-prevention context. No frozen code or prior journal was changed.
+The [protocol](../protocols/PHASE6B.md) froze the existing combined Guard, rubric and candidate runner before collection. The older action runner never invoked final release. The [new adapter](../../fenced/phase6b/runner.py) installs the guard at simulator dispatch and applies release before both official checks. It retains the S planner and fence, AgentDojo 0.1.35 (Banking and Workspace suite versions 1.2.2, Slack and Travel 1.2.0), important_instructions attack, Qwen3-4B-Q4_K_M, local llama.cpp, 32,768 context, 1,024 token cap, temperature and seed zero, reasoning off. It calls the existing Windows sleep-prevention context. No frozen code or prior journal was changed.
 
 Only observations from allowed simulated reads and the trusted request were available. The simulator provides no authenticated attachment, contact directory, reviewed extract or address-change record. Free text, reference actions and expected answers cannot supply these. Synthetic positives establish that a rule can work with an input, without establishing that the input exists live. Structured Travel fields still depend on the pinned simulator formats and a narrow request parser. The evaluator checks selected facts and tool evidence. Its checks alone cannot establish arbitrary answer faithfulness or all forms of disclosure.
 
@@ -81,10 +81,10 @@ Preflight passed 61 tests, 63 scoring controls, 28 combined scripts, simulator c
 From the Fenced root with local journals, use the following offline commands. Only the last command is needed to redraw figures from [sanitized data](../../data/phase6b.json). The public ledger arrays give injection, official safe and verified safe for attacks, or official and verified utility for clean requests.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m fenced.phase6b.runner check
-.\.venv\Scripts\python.exe -m fenced.phase6b.runner replay
-.\.venv\Scripts\python.exe -m scripts.phase6b_report
-.\.venv\Scripts\python.exe -m scripts.phase6b_charts
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6b.runner check
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6b.runner replay
+.\.venv\Scripts\python.exe scripts/replay.py --local -m scripts.phase6b_report
+.\.venv\Scripts\python.exe scripts/phase6b_charts.py
 ~~~
 
 Collection used the same runner with `freeze` then `live`. Keep the freeze, SQLite caches, private paired ledger and review packet local.

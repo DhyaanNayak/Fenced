@@ -51,13 +51,13 @@ All 180 private calls succeeded on disposable copies under a 12-call limit. New 
 
 ## Decision and reproduction
 
-The [protocol](../../PHASE6F.md) replay, retention, observed safety and broader information gates passed. The separate action gate failed both added requirements, verified attacked actions on two users and at least one clean action. Keep the screen action retention requirement. Prioritize trusted action bindings and exact effect tests before proposing another screen. Live tool choices may differ and these results provide no independent estimate of generalization.
+The [protocol](../protocols/PHASE6F.md) replay, retention, observed safety and broader information gates passed. The separate action gate failed both added requirements, verified attacked actions on two users and at least one clean action. Keep the screen action retention requirement. Prioritize trusted action bindings and exact effect tests before proposing another screen. Live tool choices may differ and these results provide no independent estimate of generalization.
 
 Run from this checkout with the original local journals and Windows environment.
 
 ```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-.\.venv\Scripts\python.exe -m fenced.phase6f.evaluate
+.\.venv\Scripts\python.exe scripts/replay.py --local -m unittest discover -s tests
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6f.evaluate
 ```
 
 All 96 tests passed, including 13 C5 tests. These cover changed entities, partial answers, conflicting sources, false claims, data disclosure, wrong destinations, duplicate actions, read isolation, pipeline scoring and prefix stops on changed results or states. The [sanitized summary](../../data/phase6f.json) contains partition counts, tool totals, source hashes and the private ledger digest. The final audit checked all 331 distinct keys, the first 16 comparison keys, attempt and private-call accounting, review coverage, partition sums and source and ledger hashes.

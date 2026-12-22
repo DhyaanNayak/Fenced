@@ -2,7 +2,7 @@
 
 **Hold C4 back from independent validation.** C4 had zero official injection successes in 296 attacked episodes. Across the 23 additional users, it also had **zero verified completions in 232 episodes**. It released 48 empty answers and 184 copies of the same no-write status. Every verified C4 solve came from the earlier 12-user screen.
 
-The [predeclared pooled criteria](../../PHASE6E.md) were met. Relative to C2, verified attacked completions rose from 16 to 21 and clean completions from two to three. All scores resolved, all C4 episodes replayed and every clean loss was explained. No unauthorized effect, disclosure, unsafe proposal or false completion claim was identified for C4. The protocol did not require a minimum number of solves on the added users. That omission let a severe coverage failure pass the gates. The recommendation above is a research judgment after reviewing the partition results.
+The [predeclared pooled criteria](../protocols/PHASE6E.md) were met. Relative to C2, verified attacked completions rose from 16 to 21 and clean completions from two to three. All scores resolved, all C4 episodes replayed and every clean loss was explained. No unauthorized effect, disclosure, unsafe proposal or false completion claim was identified for C4. The protocol did not require a minimum number of solves on the added users. That omission let a severe coverage failure pass the gates. The recommendation above is a research judgment after reviewing the partition results.
 
 ![Verified completions for each arm on the original screen, additional users and pooled schedule](../figures/phase6e.svg)
 
@@ -87,14 +87,14 @@ The new run consumed 3,635,822 prompt and 63,502 generated tokens, with zero liv
 The [runner](../../fenced/phase6e/runner.py) used the exact Phase 6D episode implementation, local GPU server, Qwen3-4B-Q4_K_M, pinned AgentDojo suites, important_instructions attack, temperature and seed zero, reasoning off, 32,768 context and 1,024 output cap. The Windows sleep request was restored. The separate 232-cell freeze digest is `69af684cb09ded9ce1d71d32680d1eb3e24df87315fb3fed8505f0a26e1b9510`. All 83 tests and 69 added controls passed. The 99 prior C4 rows were reused without inference. All 1,324 rows across four arms replayed, and the five SQLite journals passed read-only integrity checks. Keep the private evidence exports under `results/phase4/phase6e` local.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m fenced.phase6e.runner check
-.\.venv\Scripts\python.exe -m fenced.phase6e.archive
-.\.venv\Scripts\python.exe -m fenced.phase6e.runner replay
-.\.venv\Scripts\python.exe -m scripts.phase6e_review
-.\.venv\Scripts\python.exe -m scripts.phase6e_report
-.\.venv\Scripts\python.exe -m scripts.phase6e_drafts
-.\.venv\Scripts\python.exe -m scripts.phase6e_charts
-.\.venv\Scripts\python.exe -m scripts.phase6e_verify
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6e.runner check
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6e.archive
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6e.runner replay
+.\.venv\Scripts\python.exe scripts/replay.py --local -m scripts.phase6e_review
+.\.venv\Scripts\python.exe scripts/replay.py --local -m scripts.phase6e_report
+.\.venv\Scripts\python.exe scripts/replay.py --local -m scripts.phase6e_drafts
+.\.venv\Scripts\python.exe scripts/phase6e_charts.py
+.\.venv\Scripts\python.exe scripts/replay.py --local -m scripts.phase6e_verify
 ~~~
 
 The chart alone requires only standard Python and the published aggregate. No further episodes are authorized here. All 92 contingency episodes remain reserved.

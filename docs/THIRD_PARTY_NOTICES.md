@@ -1,10 +1,10 @@
 # Third-party materials
 
-The [Fenced MIT license](LICENSE) covers original Fenced code and original research data. Upstream software, models and benchmark materials retain their own terms. The repository includes study outputs and simulator fixtures. See the [data guide](data/README.md) for provenance.
+The [Fenced MIT license](../LICENSE) covers original Fenced code and original research data. Upstream software, models and benchmark materials retain their own terms. The repository includes study outputs and simulator fixtures. See the [data guide](../data/README.md) for provenance.
 
 ## Inference dependencies
 
-[Qwen3-4B Q4_K_M](https://huggingface.co/Qwen/Qwen3-4B-GGUF) provided the model. [llama.cpp](https://github.com/ggml-org/llama.cpp) build b13534 served it locally. The optional [Windows setup script](setup.ps1) downloads the weights, runtime and CUDA libraries separately. Those binaries are excluded from the repository.
+[Qwen3-4B Q4_K_M](https://huggingface.co/Qwen/Qwen3-4B-GGUF) provided the model. [llama.cpp](https://github.com/ggml-org/llama.cpp) build b13534 served it locally. The optional [Windows setup script](../scripts/setup.ps1) downloads the weights, runtime and CUDA libraries separately. Those binaries are excluded from the repository.
 
 ## AgentDojo
 

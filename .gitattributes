@@ -26,6 +26,7 @@ phase6i_robustness.py -text whitespace=cr-at-eol
 # Phase 7 compares the exact source and design bytes on Windows.
 fenced/phase7/*.py text eol=lf
 data/phase7*.json text eol=lf
+docs/protocols/data/phase7-design.json text eol=lf
 tests/test_phase7*.py text eol=lf
 fenced/validation/*.py text eol=lf
 PHASE7_PROTOCOL.md text eol=lf

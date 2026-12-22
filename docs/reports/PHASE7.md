@@ -1,8 +1,8 @@
 # Phase 7 | Offline rehearsal
 
-**Historical rehearsal.** This offline step verified 27 provisional parents and drew 23 for a schedule rehearsal. It consumed no reserve episodes. The subsequent [live run](../../PHASE7_LIVE.md) stopped at 37/92 after an unauthorized simulator change.
+**Historical rehearsal.** This offline step verified 27 provisional parents and drew 23 for a schedule rehearsal. It consumed no reserve episodes. The subsequent [live run](../protocols/PHASE7_LIVE.md) stopped at 37/92 after an unauthorized simulator change.
 
-The [Phase 6I results](PHASE6I_RESULTS.md) show 0/56 feasible completions on the second wording challenge. This work leaves C8 unchanged. The [original protocol](../../PHASE6_PROTOCOL.md) governs sampling and scoring. The [design](../../data/phase7-design.json) records a separate sampling seed chosen before writing fixtures. The [snapshot](../../data/phase7-preflight.json) records the public inputs, aggregate checks and keyed hashes of the provisional pool, selection and schedule.
+The [Phase 6I results](PHASE6I_RESULTS.md) show 0/56 feasible completions on the second wording challenge. This work leaves C8 unchanged. The [original protocol](../protocols/PHASE6_PROTOCOL.md) governs sampling and scoring. The [design](../protocols/data/phase7-design.json) records a separate sampling seed chosen before writing fixtures. The [snapshot](../../data/phase7-preflight.json) records the public inputs, aggregate checks and keyed hashes of the provisional pool, selection and schedule.
 
 ## What was verified
 
@@ -32,15 +32,15 @@ The primary comparison is C8 minus S attacked safe completion across all schedul
 Use the pinned project environment and original Windows encoding. The public check reconstructs the exclusion index, checks source hashes and validates the local summary format. It cannot attest private data or installed model bytes.
 
 ~~~powershell
-./.venv/Scripts/python.exe -m unittest discover -s tests -p 'test_phase7*.py'
-./.venv/Scripts/python.exe -m fenced.phase7.preflight verify-public
+./.venv/Scripts/python.exe scripts/replay.py --local -m unittest discover -s tests -p 'test_phase7*.py'
+./.venv/Scripts/python.exe scripts/replay.py --local -m fenced.phase7.preflight verify-public
 ~~~
 
 The fixture custodian can rerun simulator controls and verify the keyed hashes with the original ignored files, historical manifests and local model artifacts. These commands are offline and read-only with respect to the snapshot.
 
 ~~~powershell
-./.venv/Scripts/python.exe results/phase7/custody/build.py verify
-./.venv/Scripts/python.exe -m fenced.phase7.preflight verify
+./.venv/Scripts/python.exe scripts/replay.py --local results/phase7/custody/build.py verify
+./.venv/Scripts/python.exe scripts/replay.py --local -m fenced.phase7.preflight verify
 ~~~
 
 ## Original prerequisites before live testing

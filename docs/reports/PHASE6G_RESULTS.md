@@ -31,8 +31,8 @@ The numerical recovery and retention thresholds were met on these fixtures. Keep
 From the project root with the original ignored journals, run the following commands.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-.\.venv\Scripts\python.exe -m fenced.phase6g.evaluate
+.\.venv\Scripts\python.exe scripts/replay.py --local -m unittest discover -s tests
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6g.evaluate
 ~~~
 
 All 116 tests passed, including 14 new candidate tests. The evaluator writes the local review packet under ignored results/phase4/phase6g and the sanitized aggregate under data. It does not create or update review decisions.

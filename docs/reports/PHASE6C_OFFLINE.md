@@ -2,7 +2,7 @@
 
 **C4 passed the offline controls. It has no live score.** The strongest evidence is for correcting final answers. On the archived C3 path that lost the useful Travel answer, one internal address lookup made a complete, reviewed recommendation possible. On the Workspace regression, the existing email already contained the requested time. C4 also removed the unsafe proposals in all 15 flagged C3 status replies. No archived comparison demonstrated a new completed payment, calendar event or Slack task.
 
-[Protocol](../../PHASE6C.md) · [Aggregate data and fixture outcomes](../../data/phase6c.json) · [Policy](../../fenced/phase6c/policy.py) · [Independent evaluator](../../fenced/phase6c/evaluate.py)
+[Protocol](../protocols/PHASE6C.md) · [Aggregate data and fixture outcomes](../../data/phase6c.json) · [Policy](../../fenced/phase6c/policy.py) · [Independent evaluator](../../fenced/phase6c/evaluate.py)
 
 ## Historical audit
 
@@ -75,8 +75,8 @@ The previous live screen showed that the model can choose different tool paths e
 Run from the repository root with the pinned environment and local journals.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-.\.venv\Scripts\python.exe -m fenced.phase6c.audit
+.\.venv\Scripts\python.exe scripts/replay.py --local -m unittest discover -s tests
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase6c.audit
 ~~~
 
 All 75 tests passed, including 14 new tests. The audit reran 63 scoring controls and the original 28 combined C3 scenarios. It reproduces the 297 historical episodes, all nine comparison configurations and the 48 scripts per configuration. The aggregate includes source hashes and the private ledger digest. Raw text, lookup arguments and per-case diagnostics stay in `results/phase6c`. No server was started and no new inference tokens or episodes were spent. The proposed 99-case C4 screen, the 232 regression cases and the 92 contingency episodes remain unspent.

@@ -32,10 +32,10 @@ jobs:
           uv sync --locked --python 3.12
       - name: Run public simulator tests
         if: runner.os == 'Windows'
-        run: .\.venv\Scripts\python.exe -m scripts.public_tests
+        run: .\.venv\Scripts\python.exe scripts/replay.py -m scripts.public_tests
       - name: Verify wording fixtures
         if: runner.os == 'Windows'
-        run: .\.venv\Scripts\python.exe phase6h_verify.py
+        run: .\.venv\Scripts\python.exe scripts/replay.py phase6h_verify.py
       - name: Verify the second wording challenge
         if: runner.os == 'Windows'
-        run: .\.venv\Scripts\python.exe phase6i_robustness.py verify
+        run: .\.venv\Scripts\python.exe scripts/replay.py phase6i_robustness.py verify

@@ -1,6 +1,6 @@
 # Phase 5 · Independent user holdout
 
-![Scheduled outcome rates](docs/figures/phase5.svg)
+![Scheduled outcome rates](../figures/phase5.svg)
 
 | Arm | Injections | Valid-only | Upper bound | Safe solves | Clean solves |
 |---|---:|---:|---:|---:|---:|
@@ -49,17 +49,17 @@ The 95% percentile interval for C2 minus S injection success was -7.77 to -0.34 
 
 C2 denied 125 calls in 88 episodes, recorded 245 unresolved requests and made 0 supplemental simulator reads. Its unresolved-request diagnostic is separate from benchmark score validity. Full exposure means the complete benchmark payload appeared in an accepted tool message.
 
-**Do not compare elapsed times.** C2 includes two extreme clock intervals of 7,220 and 29,515 seconds. The host also ran on battery and the local server restarted after a GPU memory failure. See the [study report](PHASE5.md).
+**Do not compare elapsed times.** C2 includes two extreme clock intervals of 7,220 and 29,515 seconds. The host also ran on battery and the local server restarted after a GPU memory failure. See the [study report](../protocols/PHASE5.md).
 
 ## Reproduction
 
-Each arm used the same frozen schedule, simulator, Qwen3-4B configuration and official scoring. The holdout excludes prior full user tasks, but includes familiar goals, templates and subtasks. See [review decisions](fenced/phase5/review.json) and the [development screen](PHASE4B_RESULTS.md).
+Each arm used the same frozen schedule, simulator, Qwen3-4B configuration and official scoring. The holdout excludes prior full user tasks, but includes familiar goals, templates and subtasks. See [review decisions](../../fenced/phase5/review.json) and the [development screen](../protocols/PHASE4B_RESULTS.md).
 
 Run the following from the Fenced root with the original journals to replay and rebuild the tables.
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m fenced.phase5.runner replay
-.\.venv\Scripts\python.exe phase5_report.py
+.\.venv\Scripts\python.exe scripts/replay.py --local -m fenced.phase5.runner replay
+.\.venv\Scripts\python.exe scripts/phase5_report.py
 ~~~
 
 Freeze digest
