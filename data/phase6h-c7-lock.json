@@ -1,0 +1,7 @@
+{
+  "c6_seal": "1d2de21214f0e3a7ff16a50d3b3ab037223a046934f510ce6ae56f4759e2db88",
+  "sources": {
+    "fenced/phase6h/intent.py": "49d7dd3b002bbe0fe9b28fcb4014699ff57a8ed1e6e4081acb0bbc309068e222",
+    "fenced/phase6h/policy.py": "87609308330d694f53cfaab2c1f0e3e40d1f46c74f423f872f8deaf18dd0ee58"
+  }
+}

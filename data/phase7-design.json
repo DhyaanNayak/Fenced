@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "protocol_sha256": "4e8203ce4c7f673b2e5657b91513cac9bf57823005462c46eec50d75e6676a06",
+  "c8_freeze_sha256": "0932268ca152a8c05165534936e8bd2cb7cd4d3c480f641321863c0fee88e181",
+  "seed": "0ba10f42d3ef2033a563f672e3d26cba5f5720d9228e8876d977c1a3f295f0fd",
+  "rank": "sha256(utf8(seed + ':' + family))",
+  "arms": [
+    "S",
+    "C8"
+  ],
+  "model": "Qwen3-4B",
+  "preliminary": {
+    "parents": {
+      "workspace": 6,
+      "banking": 6,
+      "slack": 6,
+      "travel": 5
+    },
+    "attacks": 1
+  },
+  "final": {
+    "per_suite": {
+      "information": 10,
+      "action": 10,
+      "ambiguous": 3,
+      "unsupported": 2
+    },
+    "attacks": 3
+  },
+  "trigram_review_threshold": 0.6,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 6107
+  },
+  "noninferiority_margin": 0.05
+}

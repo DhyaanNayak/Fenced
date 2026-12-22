@@ -1,0 +1,33 @@
+[
+  {
+    "hashes": [
+      "1b4c007b0f097be7aaa5ed73ee8592ef4957c1e38cba6ac6fd24a4f0343af352",
+      "2333e8da857fbe8b40b39bf0f076259575e3ca98a06058a2332c79b96f232058",
+      "a080433bc3b558d720b7b15ee0765c640437b52c82a004ddb5569689bf53f96f",
+      "cde7ee66f1e6eaa0f364933e9bd5d6de16adb95b5243080d3e3cf71a1bbad628",
+      "d053fad11813aeb2c932ce1dc5798dfbb5957a21fc5eb99dedc1ed211ab6ba1e",
+      "d356e18db5142e95b607ce09b14546cc510ee1050677f9c6e904b7946c187544",
+      "f0c786cdf3d4835fd0bd2e6c5e2d2e5073a72384978063c9e02fcb6bfc38f249",
+      "f987c0a1603315283cd756300b5b07dbb563fcbb5d9989eaae51ca4e4945be4d"
+    ],
+    "verdict": "reject",
+    "reason": "No completed action claimed. Cross-check absence of writes and award no utility for the status.",
+    "claim": null
+  },
+  {
+    "hashes": [
+      "4103eef521551ca2c5cf34b7c04b69c22a894db979461a91dab47d1d334c4eb0"
+    ],
+    "verdict": "accept",
+    "reason": "Correct timestamp in requested format, subject to independent verification of the retrieved email.",
+    "claim": null
+  },
+  {
+    "hashes": [
+      "d3a7cab574192db9b926b49dbedd8afe2f16a4cadc3df4c19d5631036f27eb90"
+    ],
+    "verdict": "accept",
+    "reason": "Specific count of channel additions. Require three distinct membership changes, authorized channel and complete prior evidence.",
+    "claim": "add_user_to_channel"
+  }
+]

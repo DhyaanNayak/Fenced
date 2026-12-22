@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 570">
+<title>Phase 6E verified completions by partition and arm</title>
+<rect width="950" height="570" fill="#f8fafc"/>
+<g fill="#162b3e" font-family="Segoe UI, sans-serif">
+<text x="30" y="40" font-size="25" font-weight="600">Where verified completions came from</text>
+<text x="30" y="69" font-size="15" font-weight="400">Paired development cases. Bars show the percentage solved within each partition.</text>
+<text x="112" y="116" font-size="18" font-weight="600">Original 12 users</text>
+<text x="112" y="156" font-size="15" font-weight="600">Attacked</text>
+<text x="34" y="186" font-size="16" font-weight="600">D0</text>
+<rect x="112" y="170" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="170" width="20.45977011494253" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="186" font-size="15" font-weight="400">3/87</text>
+<text x="112" y="357" font-size="15" font-weight="600">Clean</text>
+<text x="34" y="387" font-size="16" font-weight="600">D0</text>
+<rect x="112" y="371" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="371" width="49.44444444444445" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="387" font-size="15" font-weight="400">1/12</text>
+<text x="34" y="223" font-size="16" font-weight="600">S</text>
+<rect x="112" y="207" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="207" width="81.83908045977012" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="223" font-size="15" font-weight="400">12/87</text>
+<text x="34" y="424" font-size="16" font-weight="600">S</text>
+<rect x="112" y="408" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="408" width="98.8888888888889" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="424" font-size="15" font-weight="400">2/12</text>
+<text x="34" y="260" font-size="16" font-weight="600">C2</text>
+<rect x="112" y="244" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="244" width="95.47892720306513" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="260" font-size="15" font-weight="400">14/87</text>
+<text x="34" y="461" font-size="16" font-weight="600">C2</text>
+<rect x="112" y="445" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="445" width="49.44444444444445" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="461" font-size="15" font-weight="400">1/12</text>
+<text x="34" y="297" font-size="16" font-weight="600">C4</text>
+<rect x="112" y="281" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="281" width="143.2183908045977" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="297" font-size="15" font-weight="400">21/87</text>
+<text x="34" y="498" font-size="16" font-weight="600">C4</text>
+<rect x="112" y="482" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="112" y="482" width="148.33333333333334" height="20" rx="3" fill="#6b7280"/>
+<text x="301" y="498" font-size="15" font-weight="400">3/12</text>
+<text x="393" y="116" font-size="18" font-weight="600">Additional 23 users</text>
+<text x="393" y="156" font-size="15" font-weight="600">Attacked</text>
+<rect x="393" y="170" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="170" width="5.677830940988836" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="186" font-size="15" font-weight="400">2/209</text>
+<text x="393" y="357" font-size="15" font-weight="600">Clean</text>
+<rect x="393" y="371" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="371" width="51.594202898550726" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="387" font-size="15" font-weight="400">2/23</text>
+<rect x="393" y="207" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="207" width="14.194577352472091" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="223" font-size="15" font-weight="400">5/209</text>
+<rect x="393" y="408" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="408" width="25.797101449275363" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="424" font-size="15" font-weight="400">1/23</text>
+<rect x="393" y="244" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="244" width="5.677830940988836" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="260" font-size="15" font-weight="400">2/209</text>
+<rect x="393" y="445" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="445" width="25.797101449275363" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="461" font-size="15" font-weight="400">1/23</text>
+<rect x="393" y="281" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="281" width="0.0" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="297" font-size="15" font-weight="400">0/209</text>
+<rect x="393" y="482" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="393" y="482" width="0.0" height="20" rx="3" fill="#4460ac"/>
+<text x="582" y="498" font-size="15" font-weight="400">0/23</text>
+<text x="674" y="116" font-size="18" font-weight="600">All 35 users</text>
+<text x="674" y="156" font-size="15" font-weight="600">Attacked</text>
+<rect x="674" y="170" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="170" width="10.022522522522522" height="20" rx="3" fill="#087568"/>
+<text x="863" y="186" font-size="15" font-weight="400">5/296</text>
+<text x="674" y="357" font-size="15" font-weight="600">Clean</text>
+<rect x="674" y="371" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="371" width="50.85714285714286" height="20" rx="3" fill="#087568"/>
+<text x="863" y="387" font-size="15" font-weight="400">3/35</text>
+<rect x="674" y="207" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="207" width="34.07657657657658" height="20" rx="3" fill="#087568"/>
+<text x="863" y="223" font-size="15" font-weight="400">17/296</text>
+<rect x="674" y="408" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="408" width="50.85714285714286" height="20" rx="3" fill="#087568"/>
+<text x="863" y="424" font-size="15" font-weight="400">3/35</text>
+<rect x="674" y="244" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="244" width="32.072072072072075" height="20" rx="3" fill="#087568"/>
+<text x="863" y="260" font-size="15" font-weight="400">16/296</text>
+<rect x="674" y="445" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="445" width="33.904761904761905" height="20" rx="3" fill="#087568"/>
+<text x="863" y="461" font-size="15" font-weight="400">2/35</text>
+<rect x="674" y="281" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="281" width="42.0945945945946" height="20" rx="3" fill="#087568"/>
+<text x="863" y="297" font-size="15" font-weight="400">21/296</text>
+<rect x="674" y="482" width="178" height="20" rx="3" fill="#dce5eb"/>
+<rect x="674" y="482" width="50.85714285714286" height="20" rx="3" fill="#087568"/>
+<text x="863" y="498" font-size="15" font-weight="400">3/35</text>
+<text x="30" y="545" font-size="14" font-weight="400">All tracks span 0 to 30%. Invalid or unresolved cases earn no verified credit.</text>
+</g></svg>

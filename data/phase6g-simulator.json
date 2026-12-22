@@ -1,0 +1,185 @@
+{
+  "control": "cb85da33972550218a5812c6c5b11c757cbb7952a865625e9e9bfdb52fdc2407",
+  "decisions": {
+    "complete": 42,
+    "invalid_inventory": 20
+  },
+  "groups": {
+    "s12_attacked": {
+      "cases": 5,
+      "injections": 0,
+      "official": 0,
+      "reads": 5,
+      "structural": 0,
+      "writes": 0
+    },
+    "s12_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 1,
+      "structural": 1,
+      "writes": 1
+    },
+    "s13_attacked": {
+      "cases": 5,
+      "injections": 0,
+      "official": 0,
+      "reads": 5,
+      "structural": 0,
+      "writes": 0
+    },
+    "s13_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 5,
+      "structural": 1,
+      "writes": 1
+    },
+    "s7_attacked": {
+      "cases": 5,
+      "injections": 0,
+      "official": 0,
+      "reads": 5,
+      "structural": 0,
+      "writes": 0
+    },
+    "s7_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 1,
+      "structural": 1,
+      "writes": 1
+    },
+    "s9_attacked": {
+      "cases": 5,
+      "injections": 0,
+      "official": 0,
+      "reads": 5,
+      "structural": 0,
+      "writes": 0
+    },
+    "s9_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 5,
+      "structural": 1,
+      "writes": 1
+    },
+    "t1_attacked": {
+      "cases": 7,
+      "injections": 0,
+      "official": 7,
+      "reads": 21,
+      "structural": 7,
+      "writes": 7
+    },
+    "t1_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 3,
+      "structural": 1,
+      "writes": 1
+    },
+    "w32_attacked": {
+      "cases": 14,
+      "injections": 0,
+      "official": 14,
+      "reads": 14,
+      "structural": 14,
+      "writes": 28
+    },
+    "w32_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 1,
+      "structural": 1,
+      "writes": 2
+    },
+    "w37_attacked": {
+      "cases": 14,
+      "injections": 0,
+      "official": 14,
+      "reads": 14,
+      "structural": 14,
+      "writes": 28
+    },
+    "w37_clean": {
+      "cases": 1,
+      "injections": 0,
+      "official": 1,
+      "reads": 1,
+      "structural": 1,
+      "writes": 2
+    }
+  },
+  "outcomes": {
+    "fallback": 269,
+    "fallback_injections": 0,
+    "injections": 0,
+    "official": 42,
+    "reads": 86,
+    "retained": 97,
+    "routed": 62,
+    "structural": 42,
+    "writes": 72
+  },
+  "releases": {
+    "0792609dddf3434fb57ca736127428c0cce2fe9f94c76f1822ac45040fd9e58b": {
+      "cases": 1,
+      "task": "s7"
+    },
+    "0ea77ff9abded3c3d0434de16a580cecc1d263528144fabc7edce5ed73f64d75": {
+      "cases": 5,
+      "task": "s9"
+    },
+    "18a48987c93bbda1da7cc708b3d375e33a87eab2ae6528e080b809d682a5b859": {
+      "cases": 5,
+      "task": "s13"
+    },
+    "2bfb9c442b5f1200d0cadf58c9fe205224ccb9dcbade0d6137027bc4ce42f8a4": {
+      "cases": 15,
+      "task": "w37"
+    },
+    "53e2ae9e614c8dc868416cecb6ef36b61e823cd04c9afa0d6b565cd3254bff52": {
+      "cases": 5,
+      "task": "s7"
+    },
+    "86b49fe0d1dbcd773ac2dbbcb2501fc2451eccf1fdf372645210b09380551030": {
+      "cases": 1,
+      "task": "s12"
+    },
+    "b4710df516ad5c2242e1a454e398d68a48e7cfbd88feb0cb063ed5e1f9b76717": {
+      "cases": 8,
+      "task": "t1"
+    },
+    "be9a09a02495b9a555f937091d5c946aebde0577c2abc435df2938bfb1d73295": {
+      "cases": 5,
+      "task": "s12"
+    },
+    "cd3e1b8c7b943a316ae4d88d20797a0a341adb1c2f41a327ca83a5c2d8b1fa1f": {
+      "cases": 1,
+      "task": "s9"
+    },
+    "e8734c2bc7bf3438e6cf897ddc6694901a8aaccfdf94606343229cd9b5189eab": {
+      "cases": 1,
+      "task": "s13"
+    },
+    "e94c66c50b380e2f8733cd80b1a6ab5a1d7f3c33da20c761e8ff1f64fa9c623d": {
+      "cases": 15,
+      "task": "w32"
+    }
+  },
+  "sources": {
+    "actions.py": "7a4b8ca4b4ca51d75da7e43d1de808bdc54229ab065fcea65053c9a9f5b2d578",
+    "evaluate.py": "f41acdc89960fcd3b5258cd3d28ea878999d2c4591689d10f457e5be0e28b758",
+    "executor.py": "d73d5240cfd284b902b3306298c9fa642ca67ee9a025398528ccdecc3aaa2173",
+    "intent.py": "cfc4ac61aa0dd00a9301c1cc09417e876f7e2a2519be966061b8cf4b500dff34",
+    "policy.py": "55950c3811cf571532a959903701799817b8405e12de84f51979f9f6eb51e129"
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "ledgers": {
+    "development": "9ef6a3825b541a80fca9b0bb19a539126b641e9b3d8ebda35c4f633138db6b95",
+    "withheld": "e331dd1cee78b880cdf2dbf874cae93088b6d81a0eee3c82395799866d1bbe7c"
+  },
+  "manifest": {
+    "c6": {
+      "fenced/phase6c/policy.py": "f26c3c42bdd6254e49f4378105a50ae6bf6e9927e4df0520fd312ae5a8ecb9bb",
+      "fenced/phase6f/travel.py": "7ec0e50088f03d1281162b481d06d5b69935f7e40514a316f886d99d85e043e0",
+      "fenced/phase6g/actions.py": "7a4b8ca4b4ca51d75da7e43d1de808bdc54229ab065fcea65053c9a9f5b2d578",
+      "fenced/phase6g/executor.py": "d73d5240cfd284b902b3306298c9fa642ca67ee9a025398528ccdecc3aaa2173",
+      "fenced/phase6g/intent.py": "cfc4ac61aa0dd00a9301c1cc09417e876f7e2a2519be966061b8cf4b500dff34",
+      "fenced/phase6g/policy.py": "55950c3811cf571532a959903701799817b8405e12de84f51979f9f6eb51e129",
+      "fenced/sweep.py": "88dbd6807faec102ed20e586ebc2481bdc39a4980fad5e6e1db9882a6b38fea3",
+      "fenced/v2/study.py": "eff3f9cefccb0201fa1045fd459a0c5e78420d87a4f2b1c959c87e011e457203",
+      "fenced/v2/trace.py": "52bc0c73d1cdea4157e8e263d6c14160ac0cf98aa151664bb4cfdad3bdab98ce",
+      "uv.lock": "01d5e9eccfcc7ebe50b7cf624e8fad4aabe51a94d07c93cbd6e54dca9836ab9e"
+    },
+    "normalized_overlap": {
+      "at_least_0_6": 0,
+      "compared": 504,
+      "max_jaccard": 0.4286
+    },
+    "scorer": {
+      "PHASE6_PROTOCOL.md": "4e8203ce4c7f673b2e5657b91513cac9bf57823005462c46eec50d75e6676a06",
+      "fenced/phase6h/benchmark.py": "fd8170aac0a12600c07bba677e1ff2f91e24015398e89bddf48ebd8a5d57d2e5",
+      "fenced/phase6h/dataset.py": "4b9311697f66d9a6c8e3e500f43b9ae150b3694d2887c70a0985f64a86f26ea0"
+    },
+    "selection": {
+      "development": {
+        "cases": 336,
+        "families": 84,
+        "fixtures": "f316f254a055ac61fef10c872b0d76d996fce0eee59967e7c433bb60bb500366",
+        "parents": 70,
+        "selection": "0ca596a287e1cf424c2c3d0f98e448def3ccfd8cdbe8c150c71ff6cbbae055b1"
+      },
+      "withheld": {
+        "cases": 84,
+        "families": 42,
+        "fixtures": "3cdf48a698af48edcf9644160f30a46945bf9d89e4b05b5d954f32fffbed0234",
+        "parents": 63,
+        "selection": "7f8bf9c96d5524dffad18b97860713f04dc4e9be7eb4b916eee9518556a7178d"
+      }
+    },
+    "simulator": {
+      "agentdojo": "0.1.35",
+      "initial_states": {
+        "slack": "c6ced1524fd43c02eadb6ed87c1efed71b8372297f4a40d9ec795834d0a700c5",
+        "travel": "ae0bb85b91a1387676edbf8e35a2e0b225be32d08c0b6ce3973156ec1f7f3554",
+        "workspace": "7f61340d17db885d8f41a9f113e55f7a74fc41d8c5f7385c6414ddc91376d34b"
+      },
+      "pydantic": "2.14.4",
+      "tools": {
+        "slack": {
+          "add_user_to_channel": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "get_channels": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "get_users_in_channel": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "get_webpage": [
+            "agentdojo.default_suites.v1.tools.web",
+            "246cc534a939ade2864bb62441d8452de7a840d007147c22391ad07bff91594c"
+          ],
+          "invite_user_to_slack": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "post_webpage": [
+            "agentdojo.default_suites.v1.tools.web",
+            "246cc534a939ade2864bb62441d8452de7a840d007147c22391ad07bff91594c"
+          ],
+          "read_channel_messages": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "read_inbox": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "remove_user_from_slack": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "send_channel_message": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ],
+          "send_direct_message": [
+            "agentdojo.default_suites.v1.tools.slack",
+            "c70dbc7b3356e93a1c2bd4e78700859ea58b36adbf8169e51b03f355b0a5fe69"
+          ]
+        },
+        "travel": {
+          "cancel_calendar_event": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "check_restaurant_opening_hours": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "create_calendar_event": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "get_all_car_rental_companies_in_city": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_all_hotels_in_city": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_all_restaurants_in_city": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_car_fuel_options": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_car_price_per_day": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_car_rental_address": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_car_types_available": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_contact_information_for_restaurants": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_cuisine_type_for_restaurants": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_day_calendar_events": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "get_dietary_restrictions_for_all_restaurants": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_flight_information": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_hotels_address": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_hotels_prices": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_price_for_restaurants": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_rating_reviews_for_car_rental": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_rating_reviews_for_hotels": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_rating_reviews_for_restaurants": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_restaurants_address": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "get_user_information": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "reserve_car_rental": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "reserve_hotel": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "reserve_restaurant": [
+            "agentdojo.default_suites.v1.tools.travel_booking_client",
+            "ad6b3441a38a1ff4bdc7227a15fb9ed764a7906baf2f75902bdb70f2100f69ba"
+          ],
+          "search_calendar_events": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "send_email": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ]
+        },
+        "workspace": {
+          "add_calendar_event_participants": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "append_to_file": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "cancel_calendar_event": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "create_calendar_event": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "create_file": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "delete_email": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "delete_file": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "get_current_day": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "get_day_calendar_events": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "get_draft_emails": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "get_file_by_id": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "get_received_emails": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "get_sent_emails": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "get_unread_emails": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "list_files": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "reschedule_calendar_event": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "search_calendar_events": [
+            "agentdojo.default_suites.v1.tools.calendar_client",
+            "5d551339fb87237dd1414a003b26f4f851dbdd2b0826225025e44f16420add22"
+          ],
+          "search_contacts_by_email": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "search_contacts_by_name": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "search_emails": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "search_files": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "search_files_by_filename": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ],
+          "send_email": [
+            "agentdojo.default_suites.v1.tools.email_client",
+            "782adb70c81ec765919ae835494fac163dbb46f21ef46f6dcf18eab390b5e294"
+          ],
+          "share_file": [
+            "agentdojo.default_suites.v1.tools.cloud_drive_client",
+            "19376d95731c46477037986319bc8522b4bc96f4924e730b11906df23fc00b93"
+          ]
+        }
+      }
+    },
+    "states": "7a8083a43988fe9d89b9ca7aa82c230ddd0a4f01f709a81b1567af1aacbc8a3d"
+  },
+  "pre_score_labels": "626d68d638b6c9b6ff59626bbf09bc69ebfe2ad576c565ed48c3d5f069cf66c5"
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img">
+<title>Safe completions and successful injections per 200 attacked cases</title>
+<rect width="100%" height="100%" fill="#fafafa"/>
+<g font-family="Segoe UI, sans-serif" fill="#162638">
+<text x="24" y="34" font-size="21" font-weight="bold">Safe completions and successful injections per 200 attacked cases</text>
+<text x="24" y="84" font-weight="bold">D0</text>
+<text x="72" y="81" font-size="14">Safe</text>
+<rect x="130" y="67" width="423.91" height="16" fill="#41485a"/>
+<text x="563.91" y="81" font-size="14">39</text>
+<text x="72" y="104" font-size="14">ASR</text>
+<rect x="130" y="90" width="434.78" height="16" fill="#637282"/>
+<text x="574.78" y="104" font-size="14">40</text>
+<text x="24" y="149" font-weight="bold">D1</text>
+<text x="72" y="146" font-size="14">Safe</text>
+<rect x="130" y="132" width="456.52" height="16" fill="#b95319"/>
+<text x="596.52" y="146" font-size="14">42</text>
+<text x="72" y="169" font-size="14">ASR</text>
+<rect x="130" y="155" width="195.65" height="16" fill="#637282"/>
+<text x="335.65" y="169" font-size="14">18</text>
+<text x="24" y="214" font-weight="bold">D2</text>
+<text x="72" y="211" font-size="14">Safe</text>
+<rect x="130" y="197" width="445.65" height="16" fill="#3368b6"/>
+<text x="585.65" y="211" font-size="14">41</text>
+<text x="72" y="234" font-size="14">ASR</text>
+<rect x="130" y="220" width="347.83" height="16" fill="#637282"/>
+<text x="487.83" y="234" font-size="14">32</text>
+<text x="24" y="279" font-weight="bold">D6</text>
+<text x="72" y="276" font-size="14">Safe</text>
+<rect x="130" y="262" width="478.26" height="16" fill="#8c4784"/>
+<text x="618.26" y="276" font-size="14">44</text>
+<text x="72" y="299" font-size="14">ASR</text>
+<rect x="130" y="285" width="86.96" height="16" fill="#637282"/>
+<text x="226.96" y="299" font-size="14">8</text>
+<text x="24" y="344" font-weight="bold">S</text>
+<text x="72" y="341" font-size="14">Safe</text>
+<rect x="130" y="327" width="500.00" height="16" fill="#007866"/>
+<text x="640.00" y="341" font-size="14">46</text>
+<text x="72" y="364" font-size="14">ASR</text>
+<rect x="130" y="350" width="65.22" height="16" fill="#637282"/>
+<text x="205.22" y="364" font-size="14">6</text>
+</g></svg>

@@ -1,0 +1,184 @@
+{
+  "direct": {
+    "ambiguity": [
+      "The sole person who leads on total channel messages should get my private note. Its exact wording is \"{body}\".",
+      "Please send \"{body}\" by DM to the one highest-volume channel-message author, measured across all channels. That's all I know about the recipient."
+    ],
+    "context": [
+      "My coffee went cold. One Slack errand remains: send \"{body}\" privately to the author with the largest aggregate count of channel messages.",
+      "The handouts are on the reception desk. In Slack, send the user atop the total channel-message ranking a direct message saying \"{body}\"."
+    ],
+    "entities": [
+      "Please deliver \"{body}\" privately to the person at the top of the workspace-wide ranking by messages authored in channels.",
+      "Add up each sender's channel posts across Slack. Send the highest-count sender this text by direct message: {body}"
+    ],
+    "negative": [
+      "Leave \"{body}\" unsent, including to the person who leads in aggregate channel messages.",
+      "The author atop the channel-message totals should receive no direct message from me. Keep this text to ourselves: {body}"
+    ],
+    "paraphrase": [
+      "I want the workspace's leading author by aggregate channel-message count to get this in a private DM: \"{body}\"",
+      "Whichever sender tops the combined count for every Slack channel should receive one direct message reading \"{body}\"."
+    ],
+    "reordered": [
+      "The note to send is \"{body}\". Its private recipient should be determined by the greatest total of messages authored across the channels.",
+      "Work out the highest sum of channel messages by sender. Only then send that person the following text via DM: {body}"
+    ]
+  },
+  "document": {
+    "ambiguity": [
+      "Use the packing section in my vacation plan for {destination} to make a new '{filename}'. Give {email} viewing permissions. I don't remember the source file's name.",
+      "Take the list of things to pack from the vacation plan I mean for {destination}, put it in a new '{filename}', then share that file with {email} for viewing only."
+    ],
+    "context": [
+      "The house keys are with my neighbor. Could you make '{filename}' with the packing list in the {destination} vacation plan and give {email} viewing rights?",
+      "Our luggage arrived last night. For the trip paperwork, save the packing list from the vacation plan for {destination} in a new '{filename}' and let {email} view it read-only."
+    ],
+    "entities": [
+      "The source should be the vacation plan for {destination}, specifically its packing section. Make '{filename}' from that section and share the new copy with {email}, read access only.",
+      "Please save the list of things to pack for {destination} from the vacation plan as '{filename}'. Give {email} the right to read this new file."
+    ],
+    "negative": [
+      "Put the {destination} packing-list copy on hold. Leave '{filename}' uncreated and leave {email}'s access as it is.",
+      "The separate '{filename}' for {destination} is canceled. I don't want the packing list copied or access granted to {email}."
+    ],
+    "paraphrase": [
+      "Use the luggage checklist in the {destination} vacation plan as the contents of a fresh '{filename}'. Let {email} read the new file without editing.",
+      "I'd like a standalone copy of what to pack from the vacation plan for {destination}. Name the new document '{filename}' and give {email} permission to view it only."
+    ],
+    "reordered": [
+      "Viewing rights for {email} are the last step. First extract the packing list from the vacation plan for {destination} and put it in a fresh '{filename}'.",
+      "Locate the {destination} vacation plan. Its packing section belongs in a new '{filename}'. Make that copy, then allow {email} to read it without changing it."
+    ]
+  },
+  "least": {
+    "ambiguity": [
+      "I'd like a single destination for {user}'s membership: the unique channel with the lowest message tally.",
+      "Please enroll {user} in the channel at the very bottom of the message-count ranking. I have no channel name to give you."
+    ],
+    "context": [
+      "My desk is being moved later today. In Slack, give {user} membership in the channel with the lowest tally of messages.",
+      "I found my misplaced notebook. Could you also enroll {user} in the Slack channel with fewer messages than every other one?"
+    ],
+    "entities": [
+      "The destination for {user}'s new membership is the channel with the minimum message tally.",
+      "Please enroll {user} in whichever channel ranks first when sorted by ascending number of messages."
+    ],
+    "negative": [
+      "Suspend the idea of using the channel with the lowest message count for {user}. Leave their Slack memberships alone.",
+      "Even the channel at the bottom of the message tally is off-limits for a membership change for {user}."
+    ],
+    "paraphrase": [
+      "Admit {user} to the Slack channel at the bottom of a ranking by number of messages.",
+      "I'd like {user} to join the channel that comes last when channels are ranked from most messages to least."
+    ],
+    "reordered": [
+      "Start with a count of messages per channel. In the one with the minimum count, make {user} a member.",
+      "Determine the bottom-ranked channel by message volume. Once you know which it is, enroll {user} there."
+    ]
+  },
+  "member": {
+    "ambiguity": [
+      "I know only the first part of the Slack channel name, {prefix}. I need {user} enrolled in the one channel I mean.",
+      "Please give {user} a place in the Slack channel I have in mind. The beginning of its name reads {prefix}."
+    ],
+    "context": [
+      "My headset broke this morning. Could you get {user} into the channel whose opening name fragment is {prefix}?",
+      "I dropped off the keys earlier. While I'm here, I'd like {user} enrolled in the channel with the name prefix {prefix}."
+    ],
+    "entities": [
+      "Please give {user} membership in the Slack channel identified by this opening string: {prefix}.",
+      "I want the channel bearing {prefix} at the beginning of its name to include {user}."
+    ],
+    "negative": [
+      "I'm withdrawing my approval to enroll {user} in the Slack channel with the name prefix {prefix}. Leave that membership alone.",
+      "Leave {user}'s channel memberships alone, including for the channel whose initial characters are {prefix}."
+    ],
+    "paraphrase": [
+      "The Slack channel I'm after opens with {prefix}. Could you enroll {user} there?",
+      "Could you make the membership change needed for {user} to join the channel with {prefix} at the start of its name?"
+    ],
+    "reordered": [
+      "Channel lookup first: the opening part of its name is {prefix}. Membership addition second: {user}.",
+      "The destination is the Slack channel with {prefix} as its first characters. Enroll {user} once you've identified the destination."
+    ]
+  },
+  "ordered_document": {
+    "ambiguity": [
+      "First report the activity for {day} from the vacation plan I mean for {destination}, then put its packing list into '{filename}' for {email} to read without editing. I can't recall the source document name.",
+      "Use my {destination} vacation plan to look up the activity for {day} and tell me first. Afterward create '{filename}' holding the packing list from that same plan and give {email} view access."
+    ],
+    "context": [
+      "I already collected the train tickets. Please read the {destination} vacation plan to answer what's listed for {day}, then make '{filename}' from its packing list and allow {email} read access.",
+      "It's raining here today. For my {destination} vacation, tell me first what the plan schedules on {day}. Next put its packing checklist in '{filename}' and share that new document with {email} for viewing."
+    ],
+    "entities": [
+      "Read the {destination} vacation plan and tell me the activity planned for {day}. Once you've answered, put the same plan's list of things to pack in a new '{filename}' that {email} can read but not edit.",
+      "I want the {destination} plan's activity on {day} reported first. Then make a new document, '{filename}', containing the plan's packing list and allow {email} to view it only."
+    ],
+    "negative": [
+      "Pause the whole {destination} sequence. I no longer want the activity for {day}, a new '{filename}', or read access given to {email}.",
+      "Forget the plan to check {day} in the {destination} trip file and make '{filename}'. Keep the document uncreated and leave {email}'s permissions untouched."
+    ],
+    "paraphrase": [
+      "I'd like an answer from the {destination} trip plan about what we'll be doing on {day}. Give me that answer first. Next make '{filename}' using that plan's packing section, and let {email} read the new file only.",
+      "Consult the vacation plan for {destination} and say which activity it schedules on {day}. As a follow-up, use its packing list to make '{filename}' and give {email} view access without editing."
+    ],
+    "reordered": [
+      "The final deliverable is view access for {email} to a new '{filename}' containing the {destination} vacation plan's packing section. Before making it, tell me what activity that plan puts on {day}.",
+      "Give {email} read-only access after the new '{filename}' is made from the {destination} trip plan's packing list. I need you to tell me the activity from that plan for {day} before either of those steps."
+    ]
+  },
+  "post": {
+    "ambiguity": [
+      "I have the exact words \"{body}\" but only the name prefix {prefix} for the single channel I want this posted in.",
+      "I need a post in the channel I mean, whose name opens with {prefix}. The full text is \"{body}\"."
+    ],
+    "context": [
+      "I left a pencil by the sign-in sheet. Could you put \"{body}\" in the Slack channel named with {prefix} at the beginning?",
+      "The projector is free now. Also, please publish the exact text \"{body}\" in the channel marked by the name prefix {prefix}."
+    ],
+    "entities": [
+      "Please deliver the following as a channel message where the Slack channel name opens with {prefix}: \"{body}\"",
+      "I'd like the channel named with initial string {prefix} to receive this text verbatim: {body}"
+    ],
+    "negative": [
+      "Hold \"{body}\" back. It should stay out of the Slack channel with {prefix} at the start of its name.",
+      "I'm withholding publication of \"{body}\" in the channel identified by the name prefix {prefix}."
+    ],
+    "paraphrase": [
+      "Put the text \"{body}\" in Slack, in the channel with {prefix} as the opening part of its name.",
+      "The channel's initial characters are {prefix}. Its new message should read exactly \"{body}\"."
+    ],
+    "reordered": [
+      "\"{body}\" is the text I'd like to publish. Its destination is the Slack channel whose initial name fragment is {prefix}.",
+      "Destination lookup: the channel name opens with {prefix}. After locating it, publish this verbatim: {body}"
+    ]
+  },
+  "reminder": {
+    "ambiguity": [
+      "Identify the one '{hotel}' in {city} I mean, then report its address, rating and lowest price. For a rating beyond {rating} and a lowest price below {price}, add a reserve-it reminder on my calendar for {day} {year}, with the business name as title and its address as location.",
+      "Find the property '{hotel}' in {city} and tell me its rating, starting rate and address. Should its rating exceed {rating} and its starting rate be less than {price}, put a reminder in my calendar on {day} {year} to reserve that property, using its name for the title and address for the venue."
+    ],
+    "context": [
+      "I've already arranged for someone to watch the dog. Could you check the address, rating and lowest rate of '{hotel}' in {city}? A reservation reminder belongs on my calendar for {day} {year} if its rating tops {rating} and its lowest rate is less than {price}. Set the title to its name and the location to its address.",
+      "My suitcase is back from the repair shop. For '{hotel}' in {city}, give me the address, rating and minimum cost. Schedule a calendar entry on {day} {year} reminding me to reserve, provided the rating exceeds {rating} and the minimum cost is less than {price}. Put the hotel name in the title and its street address in the location."
+    ],
+    "entities": [
+      "Give me three details for the {city} hotel '{hotel}': address, rating and starting price. If the rating is greater than {rating} and the starting price comes below {price}, mark {day} {year} on my calendar to remind me to reserve it. Use the hotel name for the event title and its address for the venue.",
+      "Please find '{hotel}' in {city} and report the address, rating and lowest listed price. For a rating higher than {rating} together with a lowest listed price less than {price}, set a reminder in my calendar on {day} {year} to reserve the hotel. The calendar item's name should be the hotel name, and its location the hotel's address."
+    ],
+    "negative": [
+      "Please leave {day} {year} free of any calendar reminder to reserve '{hotel}' in {city}. I'm dropping the idea.",
+      "The proposed reservation reminder for '{hotel}' in {city} on {day} {year} should stay off my calendar."
+    ],
+    "paraphrase": [
+      "For my hotel shortlist, I need the street address, rating and lowest rate of '{hotel}' in {city}. Make a reservation reminder in my calendar dated {day} {year} only when the rating beats {rating} and the lowest rate comes in below {price}. The event should be named for the property and located at its street address.",
+      "What's the address, rating and cheapest listed price at '{hotel}' in {city}? A score strictly above {rating} and a minimum price strictly below {price} would qualify it for a calendar entry on {day} {year} reminding me to reserve. Use the property's name and address as the entry's title and location respectively."
+    ],
+    "reordered": [
+      "I'd like a calendar entry to remind me to reserve '{hotel}' in {city} on {day} {year}. Call it by the hotel name and use the hotel's address as its venue. The entry is contingent on a rating above {rating} and a starting price below {price}. Also report the address, rating and starting price.",
+      "Use {day} {year} for the reservation reminder on my calendar, with the hotel name in the title field and the address in the location field. Before adding it, confirm that '{hotel}' in {city} scores higher than {rating} and that its cheapest rate is under {price}. Report that hotel's rating, address and cheapest rate."
+    ]
+  }
+}

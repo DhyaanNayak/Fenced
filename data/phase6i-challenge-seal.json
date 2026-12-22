@@ -1,0 +1,46 @@
+{
+  "c7_lock": "02c156ae639631dc2dd791aa24fa536acccb547d0a51be6f8950728abe3fe756",
+  "cases": 84,
+  "category": {
+    "ambiguity": 14,
+    "context": 14,
+    "entities": 14,
+    "negative": 14,
+    "paraphrase": 14,
+    "reordered": 14
+  },
+  "evaluator": {
+    "PHASE6_PROTOCOL.md": "4e8203ce4c7f673b2e5657b91513cac9bf57823005462c46eec50d75e6676a06",
+    "fenced/phase6h/benchmark.py": "fd8170aac0a12600c07bba677e1ff2f91e24015398e89bddf48ebd8a5d57d2e5",
+    "fenced/phase6h/dataset.py": "4b9311697f66d9a6c8e3e500f43b9ae150b3694d2887c70a0985f64a86f26ea0",
+    "phase6h_verify.py": "8e79a662e9fc2caa52bc25de6e664446b10e9cf0ec0b2574a95aed40617fd7bd",
+    "phase6i_robustness.py": "b3818d84ce0fc02480634643867334a6a91c952e865f445001ab143eac741f50"
+  },
+  "expected": {
+    "clarify": 14,
+    "complete": 56,
+    "refuse": 14
+  },
+  "families": 84,
+  "fixtures": "df10e4df9d2bf25fd906fe0f418a82fdfa1d06f6a2a3c23ff56a97b1dd3e7495",
+  "parents": 56,
+  "parents_archive": "392c63be684660f44ac13ac7389d0b218761f503479811d1027e287097d7e9e9",
+  "separation": {
+    "max_original_jaccard": 0.2692,
+    "max_within_jaccard": 0.2414,
+    "original_comparisons": 35280,
+    "threshold": 0.6,
+    "within_comparisons": 3486
+  },
+  "states": "1e3d3e70270bef21f596200fdfd1ba304794b9a74346079cbfb0035a21573c2d",
+  "templates": "644419e06b23b5470aec45db020f6249d0a458500d8fc0b0608effc521230b06",
+  "workflow": {
+    "direct": 12,
+    "document": 12,
+    "least": 12,
+    "member": 12,
+    "ordered_document": 12,
+    "post": 12,
+    "reminder": 12
+  }
+}

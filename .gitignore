@@ -1,10 +1,27 @@
+# Local runtime, weights and private experiment records
 .venv/
 .tools/
 models/
 results/
 cache/
-__pycache__/
-.env
+*.gguf
+*.sqlite
+*.sqlite-*
+episodes.jsonl
+*.pending
+*.part
 *.log
+
+# Machine-specific settings and working notes
+.env
+.env.*
+!.env.example
+/PHASE6F_HANDOFF.md
+
+# Python and test output
+__pycache__/
+*.py[cod]
 .pytest_cache/
 .ruff_cache/
+.coverage
+htmlcov/

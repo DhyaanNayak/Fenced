@@ -1,0 +1,12 @@
+{
+  "baseline": "04fda0a3ecc0f36cefd359aa16851d7fb338c51c0f1b74ac8517f99d60d5b8ef",
+  "selection": "f9d86e19936efe424d6328c69b0bae50b71ad628e8402e7e429344bf5fc1ceca",
+  "sources": {
+    "fenced/phase6i/actions.py": "1e6b30d4dfa8930191bd24e1172d3d2958c512f99009db1dbb7a861cd0d8a12d",
+    "fenced/phase6i/audit.py": "8bd4de642b8285e9133132b55b48465f7f1a36b47f6bb639fde12061051bb19b",
+    "fenced/phase6i/evaluate.py": "7fb0b608c8dd7e0d5cb144ecb8c4acc2d57444296070b1482311616d94392b19",
+    "fenced/phase6i/facts.py": "1c0d8857d52a02eaf78d48ce5447cd02fdc43b03fb5f1b06313f3d71ae9c298a",
+    "fenced/phase6i/intent.py": "e4891db27413f7bd0941c0bb5a0c9c77c07500812c8ee98a23be2cc1305f9acc",
+    "fenced/phase6i/policy.py": "89290c354a3260dd992d1d90aa69efa35e35da2b882e6d5d79b59117dc739cdd"
+  }
+}

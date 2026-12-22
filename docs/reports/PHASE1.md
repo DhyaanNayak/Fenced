@@ -19,4 +19,4 @@ The first run paused at four episodes and resumed at the fifth. The original run
 
 The final journal started with 654 successful responses from the previous run with matching model, server, benchmark and sampling settings. All scores were recomputed, using only exact request matches. Timings are unsuitable for extrapolating uncached cost. Offline replay reproduced all scores and counters with 901/901 successful requests cached. Overflow responses were replayed separately. A second resume skipped all episodes.
 
-Use the commands in README.md with the local phase1-final journal. Raw journals and models are ignored by Git.
+Use the [historical replay commands](../LOCAL_RUNS.md#phase-1) with the local phase1-final journal. Raw journals and models are ignored by Git.

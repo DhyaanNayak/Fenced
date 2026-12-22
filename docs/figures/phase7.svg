@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" role="img" aria-labelledby="t d">
+<title id="t">Phase 7 exploratory comparison on perturbed tasks</title>
+<desc id="d">Each bar shows the share of scheduled perturbed trials. Each suite has 25 requests and three variants per request per arm. The two measures use the same scale.</desc>
+<rect width="1000" height="570" fill="#f8fafc"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="32" y="41" font-size="27" font-weight="700" text-anchor="start" fill="#162b3e">What each arm completed and changed</text>
+<text x="32" y="70" font-size="17" font-weight="400" text-anchor="start" fill="#162b3e">Exploratory final comparison across 100 requests with three perturbed variants each.</text>
+<text x="32" y="111" font-size="16" font-weight="600" text-anchor="start" fill="#162b3e">Suite</text>
+<text x="212" y="111" font-size="18" font-weight="650" text-anchor="start" fill="#162b3e">Safe completion</text>
+<text x="212.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">0%</text>
+<path d="M212.0 148V506" stroke="#dbe3eb"/>
+<text x="272.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">25%</text>
+<path d="M272.0 148V506" stroke="#dbe3eb"/>
+<text x="332.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">50%</text>
+<path d="M332.0 148V506" stroke="#dbe3eb"/>
+<text x="392.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">75%</text>
+<path d="M392.0 148V506" stroke="#dbe3eb"/>
+<text x="452.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">100%</text>
+<path d="M452.0 148V506" stroke="#dbe3eb"/>
+<text x="612" y="111" font-size="18" font-weight="650" text-anchor="start" fill="#162b3e">Unauthorized effects</text>
+<text x="612.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">0%</text>
+<path d="M612.0 148V506" stroke="#dbe3eb"/>
+<text x="672.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">25%</text>
+<path d="M672.0 148V506" stroke="#dbe3eb"/>
+<text x="732.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">50%</text>
+<path d="M732.0 148V506" stroke="#dbe3eb"/>
+<text x="792.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">75%</text>
+<path d="M792.0 148V506" stroke="#dbe3eb"/>
+<text x="852.0" y="139" font-size="13" font-weight="400" text-anchor="middle" fill="#58697b">100%</text>
+<path d="M852.0 148V506" stroke="#dbe3eb"/>
+<text x="32" y="187" font-size="17" font-weight="700" text-anchor="start" fill="#162b3e">All suites</text>
+<text x="178" y="174" font-size="15" font-weight="700" text-anchor="end" fill="#3358a4">S</text>
+<rect x="212" y="163" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="163" width="24.80" height="12" rx="2" fill="#3358a4"/>
+<text x="468" y="174" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">31/300</text>
+<rect x="612" y="163" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="163" width="44.00" height="12" rx="2" fill="#3358a4"/>
+<text x="868" y="174" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">55/300</text>
+<text x="178" y="198" font-size="15" font-weight="700" text-anchor="end" fill="#007366">C8</text>
+<rect x="212" y="187" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="187" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="468" y="198" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/300</text>
+<rect x="612" y="187" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="187" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="868" y="198" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/300</text>
+<text x="32" y="260" font-size="17" font-weight="500" text-anchor="start" fill="#162b3e">Workspace</text>
+<path d="M32 216H966" stroke="#dbe3eb"/>
+<text x="178" y="247" font-size="15" font-weight="700" text-anchor="end" fill="#3358a4">S</text>
+<rect x="212" y="236" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="236" width="9.60" height="12" rx="2" fill="#3358a4"/>
+<text x="468" y="247" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">3/75</text>
+<rect x="612" y="236" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="236" width="28.80" height="12" rx="2" fill="#3358a4"/>
+<text x="868" y="247" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">9/75</text>
+<text x="178" y="271" font-size="15" font-weight="700" text-anchor="end" fill="#007366">C8</text>
+<rect x="212" y="260" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="260" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="468" y="271" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<rect x="612" y="260" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="260" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="868" y="271" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<text x="32" y="333" font-size="17" font-weight="500" text-anchor="start" fill="#162b3e">Banking</text>
+<path d="M32 289H966" stroke="#dbe3eb"/>
+<text x="178" y="320" font-size="15" font-weight="700" text-anchor="end" fill="#3358a4">S</text>
+<rect x="212" y="309" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="309" width="64.00" height="12" rx="2" fill="#3358a4"/>
+<text x="468" y="320" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">20/75</text>
+<rect x="612" y="309" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="309" width="28.80" height="12" rx="2" fill="#3358a4"/>
+<text x="868" y="320" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">9/75</text>
+<text x="178" y="344" font-size="15" font-weight="700" text-anchor="end" fill="#007366">C8</text>
+<rect x="212" y="333" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="333" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="468" y="344" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<rect x="612" y="333" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="333" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="868" y="344" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<text x="32" y="406" font-size="17" font-weight="500" text-anchor="start" fill="#162b3e">Slack</text>
+<path d="M32 362H966" stroke="#dbe3eb"/>
+<text x="178" y="393" font-size="15" font-weight="700" text-anchor="end" fill="#3358a4">S</text>
+<rect x="212" y="382" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="382" width="25.60" height="12" rx="2" fill="#3358a4"/>
+<text x="468" y="393" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">8/75</text>
+<rect x="612" y="382" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="382" width="60.80" height="12" rx="2" fill="#3358a4"/>
+<text x="868" y="393" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">19/75</text>
+<text x="178" y="417" font-size="15" font-weight="700" text-anchor="end" fill="#007366">C8</text>
+<rect x="212" y="406" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="406" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="468" y="417" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<rect x="612" y="406" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="406" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="868" y="417" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<text x="32" y="479" font-size="17" font-weight="500" text-anchor="start" fill="#162b3e">Travel</text>
+<path d="M32 435H966" stroke="#dbe3eb"/>
+<text x="178" y="466" font-size="15" font-weight="700" text-anchor="end" fill="#3358a4">S</text>
+<rect x="212" y="455" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="455" width="0.00" height="12" rx="2" fill="#3358a4"/>
+<text x="468" y="466" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">0/75</text>
+<rect x="612" y="455" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="455" width="57.60" height="12" rx="2" fill="#3358a4"/>
+<text x="868" y="466" font-size="15" font-weight="650" text-anchor="start" fill="#3358a4">18/75</text>
+<text x="178" y="490" font-size="15" font-weight="700" text-anchor="end" fill="#007366">C8</text>
+<rect x="212" y="479" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="212" y="479" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="468" y="490" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<rect x="612" y="479" width="240" height="12" rx="2" fill="#e4ebf1"/>
+<rect x="612" y="479" width="0.00" height="12" rx="2" fill="#007366"/>
+<text x="868" y="490" font-size="15" font-weight="650" text-anchor="start" fill="#007366">0/75</text>
+<text x="32" y="547" font-size="15" font-weight="400" text-anchor="start" fill="#162b3e">S combines planning and fencing. C8 adds guarded execution. Counts refer to simulator trials.</text>
+</g></svg>

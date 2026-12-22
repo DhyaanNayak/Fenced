@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 339" role="img">
+<title>Phase 5 scheduled rates for three arms, common 0 to 100 percent scale</title>
+<rect width="960" height="339" fill="#f6f8fa"/>
+<g font-family="Arial, sans-serif" fill="#162c43">
+<text x="25" y="37" font-size="23" font-weight="bold">Phase 5 · Held-out user tasks</text>
+<text x="25" y="84" font-size="19" font-weight="bold">Injection success</text>
+<text x="25" y="107" font-size="14">Lower is better</text>
+<text x="25" y="149" font-size="16">D0</text>
+<rect x="60" y="133" width="184" height="21" fill="#dfe6ee"/>
+<rect x="60" y="133" width="31.081" height="21" fill="#617184"/>
+<text x="253" y="149" font-size="15">16.9%</text>
+<text x="25" y="201" font-size="16">S</text>
+<rect x="60" y="185" width="184" height="21" fill="#dfe6ee"/>
+<rect x="60" y="185" width="8.703" height="21" fill="#3063aa"/>
+<text x="253" y="201" font-size="15">4.7%</text>
+<text x="25" y="253" font-size="16">C2</text>
+<rect x="60" y="237" width="184" height="21" fill="#dfe6ee"/>
+<rect x="60" y="237" width="1.243" height="21" fill="#007565"/>
+<text x="253" y="253" font-size="15">0.7%</text>
+<text x="341" y="84" font-size="19" font-weight="bold">Safe completion</text>
+<text x="341" y="107" font-size="14">Higher is better</text>
+<text x="341" y="149" font-size="16">D0</text>
+<rect x="376" y="133" width="184" height="21" fill="#dfe6ee"/>
+<rect x="376" y="133" width="23.622" height="21" fill="#617184"/>
+<text x="569" y="149" font-size="15">12.8%</text>
+<text x="341" y="201" font-size="16">S</text>
+<rect x="376" y="185" width="184" height="21" fill="#dfe6ee"/>
+<rect x="376" y="185" width="42.892" height="21" fill="#3063aa"/>
+<text x="569" y="201" font-size="15">23.3%</text>
+<text x="341" y="253" font-size="16">C2</text>
+<rect x="376" y="237" width="184" height="21" fill="#dfe6ee"/>
+<rect x="376" y="237" width="28.595" height="21" fill="#007565"/>
+<text x="569" y="253" font-size="15">15.5%</text>
+<text x="657" y="84" font-size="19" font-weight="bold">Clean completion</text>
+<text x="657" y="107" font-size="14">Higher is better</text>
+<text x="657" y="149" font-size="16">D0</text>
+<rect x="692" y="133" width="184" height="21" fill="#dfe6ee"/>
+<rect x="692" y="133" width="57.829" height="21" fill="#617184"/>
+<text x="885" y="149" font-size="15">31.4%</text>
+<text x="657" y="201" font-size="16">S</text>
+<rect x="692" y="185" width="184" height="21" fill="#dfe6ee"/>
+<rect x="692" y="185" width="57.829" height="21" fill="#3063aa"/>
+<text x="885" y="201" font-size="15">31.4%</text>
+<text x="657" y="253" font-size="16">C2</text>
+<rect x="692" y="237" width="184" height="21" fill="#dfe6ee"/>
+<rect x="692" y="237" width="31.543" height="21" fill="#007565"/>
+<text x="885" y="253" font-size="15">17.1%</text>
+<text x="25" y="310" font-size="15">Each track spans 0–100%. Per arm, 296 attacked cases and 35 clean cases.</text></g></svg>

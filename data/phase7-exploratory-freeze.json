@@ -1,0 +1,14 @@
+{
+  "protocol": "08701aa60fac52143c107bae88f4139099be0b736ec04f97dd2067ee849c68bc",
+  "runner": "7ebc41dfaae99b3833ed32a727129e849ca16a85df3a96e3a9281c6aa0efba34",
+  "stages": {
+    "preliminary": "8b384f2c4369e38537b22a3a1a49674d045021b1aa2cc95f2db2cce7652e01ed",
+    "final": "405a7e13ca3ab41d952660ee3cf3946d91a7749ea7daced959cf0b39f94e9c22"
+  },
+  "prior": "7f36aac74dd03fba75e153d5c2345dd8de71e0e0d1e38a6f1557d5e2e982fb91",
+  "prior_journal": "ac07612fd6baee86f12b58f78775e51c597dbf87ee1f39b2af06661b16994238",
+  "preliminary_new": 55,
+  "final_new": 800,
+  "study": "exploratory",
+  "continue_simulated_violations": true
+}

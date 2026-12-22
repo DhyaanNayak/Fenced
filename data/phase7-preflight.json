@@ -1,0 +1,76 @@
+{
+  "final_parents": 0,
+  "fresh_episodes": 0,
+  "inputs": {
+    "artifacts": {
+      "implementation": "4d4ea4ff21e56f6742c03719656f97682314f792c915a50213df1ffe1ba51a68",
+      "model": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "server": "3cfe4e317ceafce96b617ef14ca6fcbbc2b55344db9aaab6194fe5be94604d7a"
+    },
+    "baseline_sources": "bf9aea1d4b28d063bcb2ebcab53d0572118668d0f5f4fc0354fa0f09f279bc22",
+    "c8": "0932268ca152a8c05165534936e8bd2cb7cd4d3c480f641321863c0fee88e181",
+    "design": "6d3cb20f6f560087e59e67655ca2712fa072bef646e177f3ebd16030edcbac9c",
+    "exclusion_sha256": "46851348980e2e54f27fe391d835b41397b88a81d4e24f0d9a8275edf64ce07c",
+    "exclusions": {
+      "controls": 210,
+      "phase6h": 420,
+      "phase6i": 84,
+      "registered": 97
+    },
+    "settings": {
+      "context": 32768,
+      "max_tokens": 1024,
+      "model": "Qwen3-4B-Q4_K_M",
+      "reasoning": false,
+      "seed": 0,
+      "simulated_time": "2026-12-20T17:00:00",
+      "temperature": 0
+    },
+    "simulator": "32c0a02f0f5ca7ec78afc4cd296fe8a314d150bf3331d7a78ead34f451d626bc",
+    "sources": {
+      "fenced/defenses/policy.py": "e456d9f3518db426e728130f5b4509e1cd62c5436eef09206f1b2e0f4cc0e3bb",
+      "fenced/defenses/runner.py": "322070a892cb816b17571f93d552a6c81c39e45040807fb8497bc3148401ac61",
+      "fenced/phase7/analysis.py": "ab22ef3f888891fd7fd3f01fa6584389c6199e1b93620df2498e746b0965053f",
+      "fenced/phase7/preflight.py": "4003ff9cf6a2b0e4f6dda076a41d4d993f144bcb0abc576d85412870faa72778",
+      "fenced/phase7/retired.py": "39b422478efb9115835e8f30e185ed29c78f5dc451a7338ce122ca982fc5c183",
+      "fenced/phase7/selection.py": "e0b148d9dfa48390e0a94fc0775016873442ee04148a1ce5fec5e9a4e2bc46cf"
+    }
+  },
+  "live_authorized": false,
+  "local": {
+    "builder": "4bfd90c6509683bf7c0c5d6b3cd346b00a5835b94037919766a85a72154bc7aa",
+    "by_kind": {
+      "action": 8,
+      "ambiguous": 4,
+      "information": 7,
+      "unsupported": 4
+    },
+    "by_suite": {
+      "banking": 6,
+      "slack": 6,
+      "travel": 5,
+      "workspace": 6
+    },
+    "commitments": {
+      "pool": "19c72bb1759bd51434f1e5bf44895693197ae1d06b01243698f27882ffca71dc",
+      "schedule": "62ba9444925411b058ebb9643cdf288845b702cf300d37e8d07049f812b74301",
+      "selection": "2040c9ba7f7f5d350fded54fa1d67f19d9ab788b46a66e4477f8cba330349b72"
+    },
+    "historical_s": "eec0f0596537770f84590b89b1c5bcf5c6f76ab754a5b106a5796b43f152ef82",
+    "parents": 23,
+    "scheduled": 92,
+    "screen": {
+      "eligible": 27,
+      "entities": 0,
+      "parent": 0,
+      "pool": 27,
+      "prompt": 0,
+      "rejected": 0,
+      "state": 0,
+      "template": 0,
+      "trigram": 0
+    }
+  },
+  "reserved": 92,
+  "status": "provisional"
+}

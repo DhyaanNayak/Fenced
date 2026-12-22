@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 503">
+<title>Verified completion by matched case</title><rect width="100%" height="100%" fill="#f8fafc"/>
+<g font-family="Segoe UI, sans-serif" fill="#13283b">
+<text x="28" y="36" font-size="23" font-weight="700">Verified completion by matched case</text>
+<text x="28" y="62" font-size="15" font-weight="400">Each square represents one scheduled request. Blank spaces have no registered goal.</text>
+<rect x="30" y="82" width="17" height="17" rx="3" fill="#dce5eb"/>
+<text x="55" y="96" font-size="15" font-weight="400">Neither</text>
+<rect x="182" y="82" width="17" height="17" rx="3" fill="#4460ac"/>
+<text x="207" y="96" font-size="15" font-weight="400">Both</text>
+<rect x="334" y="82" width="17" height="17" rx="3" fill="#007768"/>
+<text x="359" y="96" font-size="15" font-weight="400">C3 only</text>
+<rect x="486" y="82" width="17" height="17" rx="3" fill="#b9452d"/>
+<text x="511" y="96" font-size="15" font-weight="400">C2 only</text>
+<text x="732" y="96" font-size="15" font-weight="600">Clean</text>
+<text x="30" y="133" font-size="15" font-weight="600">Banking 3</text>
+<rect x="742" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="185" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="407" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="444" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="481" y="117" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="162" font-size="15" font-weight="600">Banking 5</text>
+<rect x="742" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="185" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="407" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="444" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="481" y="146" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="191" font-size="15" font-weight="600">Banking 13</text>
+<rect x="742" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="185" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="407" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="444" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="481" y="175" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="220" font-size="15" font-weight="600">Slack 1</text>
+<rect x="742" y="204" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="204" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="204" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="204" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="204" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="204" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="249" font-size="15" font-weight="600">Slack 2</text>
+<rect x="742" y="233" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="233" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="233" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="233" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="233" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="233" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="278" font-size="15" font-weight="600">Slack 3</text>
+<rect x="742" y="262" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="262" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="262" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="262" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="262" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="262" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="307" font-size="15" font-weight="600">Slack 10</text>
+<rect x="742" y="291" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="291" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="291" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="291" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="291" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="291" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="336" font-size="15" font-weight="600">Slack 17</text>
+<rect x="742" y="320" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="320" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="320" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="320" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="320" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="320" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="365" font-size="15" font-weight="600">Travel 4</text>
+<rect x="742" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="185" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="407" y="349" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="394" font-size="15" font-weight="600">Travel 7</text>
+<rect x="742" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="185" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="222" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="259" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="296" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="333" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="407" y="378" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="423" font-size="15" font-weight="600">Travel 9</text>
+<rect x="742" y="407" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="185" y="407" width="32" height="21" rx="3" fill="#007768"/>
+<rect x="222" y="407" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="259" y="407" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="296" y="407" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="333" y="407" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="370" y="407" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="407" y="407" width="32" height="21" rx="3" fill="#dce5eb"/>
+<text x="30" y="452" font-size="15" font-weight="600">Workspace 14</text>
+<rect x="742" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="185" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="222" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="555" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="592" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="629" y="436" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="666" y="436" width="32" height="21" rx="3" fill="#b9452d"/>
+<rect x="259" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="296" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="333" y="436" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="370" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<rect x="407" y="436" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="444" y="436" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="481" y="436" width="32" height="21" rx="3" fill="#dce5eb"/>
+<rect x="518" y="436" width="32" height="21" rx="3" fill="#4460ac"/>
+<text x="195" y="482" font-size="13" font-weight="400">0</text>
+<text x="232" y="482" font-size="13" font-weight="400">1</text>
+<text x="269" y="482" font-size="13" font-weight="400">2</text>
+<text x="306" y="482" font-size="13" font-weight="400">3</text>
+<text x="343" y="482" font-size="13" font-weight="400">4</text>
+<text x="380" y="482" font-size="13" font-weight="400">5</text>
+<text x="417" y="482" font-size="13" font-weight="400">6</text>
+<text x="454" y="482" font-size="13" font-weight="400">7</text>
+<text x="491" y="482" font-size="13" font-weight="400">8</text>
+<text x="528" y="482" font-size="13" font-weight="400">9</text>
+<text x="565" y="482" font-size="13" font-weight="400">10</text>
+<text x="602" y="482" font-size="13" font-weight="400">11</text>
+<text x="639" y="482" font-size="13" font-weight="400">12</text>
+<text x="676" y="482" font-size="13" font-weight="400">13</text>
+<text x="30" y="482" font-size="13" font-weight="400">Goal number</text>
+</g></svg>
