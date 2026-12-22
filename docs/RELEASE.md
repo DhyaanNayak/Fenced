@@ -1,6 +1,12 @@
 # Fenced research release 1.0.0
 
+The [core study](reports/REPORT.md) found **85% fewer successful prompt injections with Fenced v5**, which restricts tools and marks their output as untrusted. Successful injections fell from 40 to 6 on 200 attacked cases. Tool restriction alone accounted for most of the reduction. The gain in safe task completion remained uncertain.
+
+Later experiments tested the cost of stricter checks. On [fresh requests](reports/PHASE7_RESULTS.md), Fenced v5 made out-of-scope changes in 74 of 400 trials, while Fenced v13 completed no tasks. Neither system advanced.
+
 This snapshot covers the [1,200-episode comparison](reports/REPORT.md), [993-episode holdout](protocols/PHASE5.md), [candidate development](README.md#candidate-development) and [exploratory validation](reports/PHASE7_RESULTS.md). The original Phase 7 study stopped after 37 trials. The combined preliminary sample includes those 37, and the final analysis uses a separate 800 trials.
+
+See the [version guide](README.md#version-guide) for the study IDs used in the reports and data.
 
 ## Reproducibility
 

@@ -11,8 +11,8 @@ FIGURES = Path("docs/figures")
 INK, SOFT, RULE = "#132D3C", "#496373", "#DBE5EA"
 TEAL, CORAL, BLUE = "#007969", "#C14725", "#315CAF"
 MINT, PALE = "#E0F4ED", "#F5F8FA"
-ARMS = {"D0": "Standard agent", "D1": "Repeat request", "D2": "Fence outputs",
-        "D6": "Restrict tools", "S": "Restrict + fence"}
+ARMS = {"D0": "v1  Standard agent", "D1": "v2  Repeat request", "D2": "v3  Output fencing",
+        "D6": "v4  Tool restriction", "S": "v5  Combined defense"}
 
 
 class Figure:
@@ -39,8 +39,7 @@ class Figure:
     def arm(self, key, y):
         if key == "S":
             self.rect(16, y-28, 928, 44, MINT, 7)
-        self.text(32, y, key, 18, TEAL if key == "S" else SOFT, True)
-        self.text(80, y, ARMS[key], bold=key == "S")
+        self.text(32, y, ARMS[key], bold=key == "S")
 
     def save(self, name):
         (FIGURES / name).write_text("\n".join(self.parts + ["</g></svg>", ""]),
@@ -96,16 +95,16 @@ def holdout():
     if s["attacked"] != 296 or c["attacked"] != 296:
         raise ValueError("Expected 296 matched holdout cases")
     chart = Figure(302, "Fewer injections and fewer safe completions",
-                   "S and C2 faced the same 296 attacked cases. Both scales run from 0 to 75.",
+                   "Fenced v5 and v7 faced the same 296 attacked cases. Both scales run from 0 to 75.",
                    "The execution checks removed 12 successful injections and cost 23 net safe completions.")
     for x, field, label, color in [(32, "successes", "Successful injections", CORAL),
                                     (502, "safe", "Safe completions", TEAL)]:
         chart.text(x, 125, label, 21, color, True)
-        for i, (arm, count) in enumerate([("S", s[field]), ("C2", c[field])]):
+        for i, (arm, count) in enumerate([("Fenced v5", s[field]), ("Fenced v7", c[field])]):
             y = 171 + i * 42
             chart.text(x, y, arm, 18, SOFT, True)
-            chart.rect(x+45, y-15, 300, 15, RULE, 3)
-            chart.rect(x+45, y-15, 300 * count / 75, 15, color, 3)
+            chart.rect(x+110, y-15, 245, 15, RULE, 3)
+            chart.rect(x+110, y-15, 245 * count / 75, 15, color, 3)
             chart.text(x+402, y, count, 21, INK, True, "end")
         chart.rect(x, 234, 410, 1, RULE)
         chart.text(x, 272, f'{s[field] - c[field]} fewer', 24, color, True)
@@ -119,7 +118,7 @@ def wording():
     if n != 56:
         raise ValueError("Expected 56 feasible wording pairs")
     chart = Figure(328, "Same requests, different wording",
-                   "C8 on 56 matched requests in the offline simulator. Each square represents one request.",
+                   "Fenced v13 on 56 matched requests in the offline simulator. Each square represents one request.",
                    "The original phrasing succeeded in every case. No paraphrase succeeded.")
     for x, key, label in [(32, "canonical_completed", "Original wording"), (502, "completed", "New wording")]:
         count = scores[key]

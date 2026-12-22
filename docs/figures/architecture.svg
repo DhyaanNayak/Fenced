@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" role="img" aria-labelledby="t d">
   <title id="t">How Fenced limits tools and handles their output</title>
-  <desc id="d">The planner sees the request and a static catalog. The agent can answer or call an allowed tool. C2 adds a scope check before execution. Tool results and errors return to the agent with untrusted text marked.</desc>
+  <desc id="d">The planner sees the request and a static catalog. The agent can answer or call an allowed tool. Fenced v6 and v7 add a scope check before execution. Tool results and errors return to the agent with untrusted text marked.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0 0 10 5 0 10Z" fill="#496373"/>
@@ -42,8 +42,8 @@
     </g>
     <text x="639" y="227" font-size="17" font-weight="600">Tool call</text>
     <path d="M726 219H741" stroke="#C14725" stroke-width="2" stroke-dasharray="4 3"/>
-    <text x="751" y="215" font-size="16" font-weight="700" fill="#B43D1C">C2 only</text>
+    <text x="751" y="215" font-size="16" font-weight="700" fill="#B43D1C">Fenced v6 and v7</text>
     <text x="751" y="237" font-size="16" fill="#496373">Check action scope</text>
-    <text x="32" y="368" font-size="16" fill="#496373">S uses planning and fencing. C2 also checks proposed actions before a tool can run.</text>
+    <text x="32" y="368" font-size="16" fill="#496373">Fenced v5 uses planning and fencing. Versions v6 and v7 also check proposed actions before a tool can run.</text>
   </g>
 </svg>

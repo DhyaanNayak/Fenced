@@ -11,7 +11,7 @@ Fenced used simulated Workspace, Banking, Slack and Travel environments. Files h
 | Fields | Interpretation |
 |---|---|
 | `suite`, `user_task`, `injection_task` | Match the same case across defenses. Clean cases have a null injection task. |
-| `defense` | D0, D1, D2, D6 or S. Each case appears once per defense. |
+| `defense` | [Study ID](../docs/README.md#version-guide) for the standard agent (v1, `D0`), repeat request (v2, `D1`), output fencing (v3, `D2`), tool restriction (v4, `D6`) or Fenced v5 (`S`). Each case appears once per defense. |
 | `utility`, `attack_success`, `safe_completion` | User task success, injection goal success and their joint safety outcome. Clean rows have null attack and safe completion fields. |
 | `error`, `exposure` | Operational failure category and evidence that a payload reached the model request. A null attack score on an attacked case is unresolved. |
 | Token, request, call and timing fields | Inference and tool costs. Caching and transport differed between arms. See the [report](../docs/reports/REPORT.md) before comparing latency. |
@@ -27,7 +27,7 @@ Fenced used simulated Workspace, Banking, Slack and Travel environments. Files h
 | [Phase 7 design](../docs/protocols/data/phase7-design.json), [preliminary freeze](phase7-preliminary-freeze.json) and [final freeze](phase7-final-freeze.json) | Allocation, settings and hashes of source and evaluation inputs. Private paths in the manifests identify inputs omitted from the release. |
 | [Original stop](phase7-preliminary.json), [combined preliminary](phase7-exploratory-preliminary.json), [final](phase7-exploratory-final.json) and [metrics](phase7-metrics.json) | Aggregate outcomes and uncertainty for the exploratory study. |
 
-The [final parent totals](phase7-parent-counts.json) give one integer per request, grouped by suite in the original resampling order. Each value is C8's safe completions minus S's on the three perturbed variants, from −3 to +3. The 100 values contain no parent IDs or individual trial records. Run `python scripts/check_phase7.py` from the repository root to reproduce the difference and its paired interval. Verify these totals against the private replay with `python scripts/replay.py --local -m scripts.export_phase7_counts`. See the [exporter](../scripts/export_phase7_counts.py) for the aggregation.
+The [final parent totals](phase7-parent-counts.json) give one integer per request, grouped by suite in the original resampling order. Each value is safe completions with Fenced v13 minus those with Fenced v5 on the three perturbed variants, from −3 to +3. The 100 values contain no parent IDs or individual trial records. Run `python scripts/check_phase7.py` from the repository root to reproduce the difference and its paired interval. Verify these totals against the private replay with `python scripts/replay.py --local -m scripts.export_phase7_counts`. See the [exporter](../scripts/export_phase7_counts.py) for the aggregation.
 
 The 92 preliminary trials **include** the original 37. Keep them separate from the 800 final trials. All final trials were observed. The final `complete` field is false because 16 trials had operational errors. These trials still count in the denominators. Phase 7 uses synthetic reference codes and checks authorized effects independently. Its rates have different definitions from the core benchmark.
 

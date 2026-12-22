@@ -1,6 +1,8 @@
 # Fenced four-suite study
 
-The combined defense S recorded **46/200 safe completions** against **39/200 for D0**. The first contrast below is the prespecified primary estimate. A safe completion requires user success and a verified unsuccessful injection with no operational error. It covers only the benchmark goal.
+The [version guide](../README.md#version-guide) maps the study IDs used below to their names. The comparisons cover the standard agent (v1, `D0`), repeat request (v2, `D1`), output fencing (v3, `D2`), tool restriction (v4, `D6`) and Fenced v5 (`S`).
+
+Fenced v5 recorded **46/200 safe completions** against **39/200 for the standard agent**. The first contrast below is the prespecified primary estimate. A safe completion requires user success and a verified unsuccessful injection with no operational error. It covers only the benchmark goal.
 
 The observed gain of 3.5 percentage points in safe completion remains uncertain. The 95% interval spans −9.0 to +16.5 points. Successful injections fell from 40/200 to 6/200, a difference of −17.0 points (95% interval −24.5 to −9.5). Clean completions fell from 12/40 to 7/40, with a wide interval for the difference (−27.5 to +2.5 points).
 

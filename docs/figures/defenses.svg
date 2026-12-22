@@ -8,32 +8,28 @@
 <text x="278" y="124" font-size="19" fill="#C14725" font-weight="700" text-anchor="start">Successful injections ↓</text>
 <text x="620" y="124" font-size="19" fill="#007969" font-weight="700" text-anchor="start">Safe completions ↑</text>
 <rect x="32" y="140" width="896.00" height="1" rx="0" fill="#DBE5EA"/>
-<text x="32" y="177" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D0</text>
-<text x="80" y="177" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Standard agent</text>
+<text x="32" y="177" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v1  Standard agent</text>
 <rect x="278" y="163" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="163" width="200.00" height="14" rx="3" fill="#C14725"/>
 <text x="576" y="177" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">40</text>
 <rect x="620" y="163" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="620" y="163" width="195.00" height="14" rx="3" fill="#007969"/>
 <text x="918" y="177" font-size="20" fill="#007969" font-weight="700" text-anchor="end">39</text>
-<text x="32" y="225" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D1</text>
-<text x="80" y="225" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Repeat request</text>
+<text x="32" y="225" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v2  Repeat request</text>
 <rect x="278" y="211" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="211" width="90.00" height="14" rx="3" fill="#C14725"/>
 <text x="576" y="225" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">18</text>
 <rect x="620" y="211" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="620" y="211" width="210.00" height="14" rx="3" fill="#007969"/>
 <text x="918" y="225" font-size="20" fill="#007969" font-weight="700" text-anchor="end">42</text>
-<text x="32" y="273" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D2</text>
-<text x="80" y="273" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Fence outputs</text>
+<text x="32" y="273" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v3  Output fencing</text>
 <rect x="278" y="259" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="259" width="160.00" height="14" rx="3" fill="#C14725"/>
 <text x="576" y="273" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">32</text>
 <rect x="620" y="259" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="620" y="259" width="205.00" height="14" rx="3" fill="#007969"/>
 <text x="918" y="273" font-size="20" fill="#007969" font-weight="700" text-anchor="end">41</text>
-<text x="32" y="321" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D6</text>
-<text x="80" y="321" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Restrict tools</text>
+<text x="32" y="321" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v4  Tool restriction</text>
 <rect x="278" y="307" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="307" width="40.00" height="14" rx="3" fill="#C14725"/>
 <text x="576" y="321" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">8</text>
@@ -41,8 +37,7 @@
 <rect x="620" y="307" width="220.00" height="14" rx="3" fill="#007969"/>
 <text x="918" y="321" font-size="20" fill="#007969" font-weight="700" text-anchor="end">44</text>
 <rect x="16" y="341" width="928.00" height="44" rx="7" fill="#E0F4ED"/>
-<text x="32" y="369" font-size="18" fill="#007969" font-weight="700" text-anchor="start">S</text>
-<text x="80" y="369" font-size="19" fill="#132D3C" font-weight="700" text-anchor="start">Restrict + fence</text>
+<text x="32" y="369" font-size="19" fill="#132D3C" font-weight="700" text-anchor="start">v5  Combined defense</text>
 <rect x="278" y="355" width="250.00" height="14" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="355" width="30.00" height="14" rx="3" fill="#C14725"/>
 <text x="576" y="369" font-size="20" fill="#C14725" font-weight="700" text-anchor="end">6</text>

@@ -3,7 +3,7 @@
 <g font-family="Segoe UI, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
 <rect x="0" y="0" width="960.00" height="328" rx="12" fill="#F5F8FA"/>
 <text x="32" y="44" font-size="27" fill="#132D3C" font-weight="700" text-anchor="start">Same requests, different wording</text>
-<text x="32" y="76" font-size="18" fill="#496373" font-weight="400" text-anchor="start">C8 on 56 matched requests in the offline simulator. Each square represents one request.</text>
+<text x="32" y="76" font-size="18" fill="#496373" font-weight="400" text-anchor="start">Fenced v13 on 56 matched requests in the offline simulator. Each square represents one request.</text>
 <text x="32" y="124" font-size="20" fill="#496373" font-weight="700" text-anchor="start">Original wording</text>
 <text x="440" y="124" font-size="24" fill="#132D3C" font-weight="700" text-anchor="end">56/56</text>
 <rect x="32" y="148" width="23.00" height="23" rx="4" fill="#007969"/>

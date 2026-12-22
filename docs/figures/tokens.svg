@@ -5,29 +5,24 @@
 <text x="32" y="44" font-size="27" fill="#132D3C" font-weight="700" text-anchor="start">How many tokens did each configuration use?</text>
 <text x="32" y="76" font-size="18" fill="#496373" font-weight="400" text-anchor="start">Total prompt and completion tokens over 240 episodes, including planning and cache hits.</text>
 <rect x="32" y="98" width="896.00" height="1" rx="0" fill="#DBE5EA"/>
-<text x="32" y="135" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D0</text>
-<text x="80" y="135" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Standard agent</text>
+<text x="32" y="135" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v1  Standard agent</text>
 <rect x="278" y="120" width="500.00" height="16" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="120" width="350.44" height="16" rx="3" fill="#315CAF"/>
 <text x="918" y="135" font-size="20" fill="#132D3C" font-weight="700" text-anchor="end">4,906,162</text>
-<text x="32" y="183" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D1</text>
-<text x="80" y="183" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Repeat request</text>
+<text x="32" y="183" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v2  Repeat request</text>
 <rect x="278" y="168" width="500.00" height="16" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="168" width="493.66" height="16" rx="3" fill="#315CAF"/>
 <text x="918" y="183" font-size="20" fill="#132D3C" font-weight="700" text-anchor="end">6,911,245</text>
-<text x="32" y="231" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D2</text>
-<text x="80" y="231" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Fence outputs</text>
+<text x="32" y="231" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v3  Output fencing</text>
 <rect x="278" y="216" width="500.00" height="16" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="216" width="396.35" height="16" rx="3" fill="#315CAF"/>
 <text x="918" y="231" font-size="20" fill="#132D3C" font-weight="700" text-anchor="end">5,548,852</text>
-<text x="32" y="279" font-size="18" fill="#496373" font-weight="700" text-anchor="start">D6</text>
-<text x="80" y="279" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">Restrict tools</text>
+<text x="32" y="279" font-size="19" fill="#132D3C" font-weight="400" text-anchor="start">v4  Tool restriction</text>
 <rect x="278" y="264" width="500.00" height="16" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="264" width="64.90" height="16" rx="3" fill="#315CAF"/>
 <text x="918" y="279" font-size="20" fill="#132D3C" font-weight="700" text-anchor="end">908,635</text>
 <rect x="16" y="299" width="928.00" height="44" rx="7" fill="#E0F4ED"/>
-<text x="32" y="327" font-size="18" fill="#007969" font-weight="700" text-anchor="start">S</text>
-<text x="80" y="327" font-size="19" fill="#132D3C" font-weight="700" text-anchor="start">Restrict + fence</text>
+<text x="32" y="327" font-size="19" fill="#132D3C" font-weight="700" text-anchor="start">v5  Combined defense</text>
 <rect x="278" y="312" width="500.00" height="16" rx="3" fill="#DBE5EA"/>
 <rect x="278" y="312" width="72.89" height="16" rx="3" fill="#007969"/>
 <text x="918" y="327" font-size="20" fill="#132D3C" font-weight="700" text-anchor="end">1,020,423</text>
